@@ -94,11 +94,11 @@ function convertValue(value, dataType, table, column) {
       const numeric = Number(value);
       const milliseconds = Math.abs(numeric) < 100000000000 ? numeric * 1000 : numeric;
       const date = new Date(milliseconds);
-      if (Number.isNaN(date.getTime())) throw new Error(`Invalid timestamp in \${table}.\${column}: \${value}`);
+      if (Number.isNaN(date.getTime())) throw new Error('Invalid timestamp in ' + table + '.' + column + ': ' + value);
       return date.toISOString();
     }
     const date = new Date(value);
-    if (Number.isNaN(date.getTime())) throw new Error(`Invalid timestamp in \${table}.\${column}: \${value}`);
+    if (Number.isNaN(date.getTime())) throw new Error('Invalid timestamp in ' + table + '.' + column + ': ' + value);
     return date.toISOString();
   }
   return value;
