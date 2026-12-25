@@ -13186,6 +13186,7 @@ export namespace Prisma {
      * The data used to create many Users.
      */
     data: UserCreateManyInput | UserCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -13200,6 +13201,7 @@ export namespace Prisma {
      * The data used to create many Users.
      */
     data: UserCreateManyInput | UserCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -14277,6 +14279,7 @@ export namespace Prisma {
      * The data used to create many Roles.
      */
     data: RoleCreateManyInput | RoleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -14291,6 +14294,7 @@ export namespace Prisma {
      * The data used to create many Roles.
      */
     data: RoleCreateManyInput | RoleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -15255,6 +15259,7 @@ export namespace Prisma {
      * The data used to create many Permissions.
      */
     data: PermissionCreateManyInput | PermissionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -15269,6 +15274,7 @@ export namespace Prisma {
      * The data used to create many Permissions.
      */
     data: PermissionCreateManyInput | PermissionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -16196,6 +16202,7 @@ export namespace Prisma {
      * The data used to create many UserRoles.
      */
     data: UserRoleCreateManyInput | UserRoleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -16210,6 +16217,7 @@ export namespace Prisma {
      * The data used to create many UserRoles.
      */
     data: UserRoleCreateManyInput | UserRoleCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -17121,6 +17129,7 @@ export namespace Prisma {
      * The data used to create many RolePermissions.
      */
     data: RolePermissionCreateManyInput | RolePermissionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -17135,6 +17144,7 @@ export namespace Prisma {
      * The data used to create many RolePermissions.
      */
     data: RolePermissionCreateManyInput | RolePermissionCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -18112,6 +18122,7 @@ export namespace Prisma {
      * The data used to create many AuditLogs.
      */
     data: AuditLogCreateManyInput | AuditLogCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -18126,6 +18137,7 @@ export namespace Prisma {
      * The data used to create many AuditLogs.
      */
     data: AuditLogCreateManyInput | AuditLogCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -19174,6 +19186,7 @@ export namespace Prisma {
      * The data used to create many Departments.
      */
     data: DepartmentCreateManyInput | DepartmentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -19188,6 +19201,7 @@ export namespace Prisma {
      * The data used to create many Departments.
      */
     data: DepartmentCreateManyInput | DepartmentCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -20572,6 +20586,7 @@ export namespace Prisma {
      * The data used to create many Employees.
      */
     data: EmployeeCreateManyInput | EmployeeCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -20586,6 +20601,7 @@ export namespace Prisma {
      * The data used to create many Employees.
      */
     data: EmployeeCreateManyInput | EmployeeCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -21840,6 +21856,7 @@ export namespace Prisma {
      * The data used to create many EmployeeDocuments.
      */
     data: EmployeeDocumentCreateManyInput | EmployeeDocumentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -21854,6 +21871,7 @@ export namespace Prisma {
      * The data used to create many EmployeeDocuments.
      */
     data: EmployeeDocumentCreateManyInput | EmployeeDocumentCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -22865,6 +22883,7 @@ export namespace Prisma {
      * The data used to create many Attendances.
      */
     data: AttendanceCreateManyInput | AttendanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -22879,6 +22898,7 @@ export namespace Prisma {
      * The data used to create many Attendances.
      */
     data: AttendanceCreateManyInput | AttendanceCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -23926,6 +23946,7 @@ export namespace Prisma {
      * The data used to create many LeaveRequests.
      */
     data: LeaveRequestCreateManyInput | LeaveRequestCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -23940,6 +23961,7 @@ export namespace Prisma {
      * The data used to create many LeaveRequests.
      */
     data: LeaveRequestCreateManyInput | LeaveRequestCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -24951,6 +24973,7 @@ export namespace Prisma {
      * The data used to create many LeaveBalances.
      */
     data: LeaveBalanceCreateManyInput | LeaveBalanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -24965,6 +24988,7 @@ export namespace Prisma {
      * The data used to create many LeaveBalances.
      */
     data: LeaveBalanceCreateManyInput | LeaveBalanceCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -25966,6 +25990,7 @@ export namespace Prisma {
      * The data used to create many Shifts.
      */
     data: ShiftCreateManyInput | ShiftCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -25980,6 +26005,7 @@ export namespace Prisma {
      * The data used to create many Shifts.
      */
     data: ShiftCreateManyInput | ShiftCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -27143,6 +27169,7 @@ export namespace Prisma {
      * The data used to create many Payrolls.
      */
     data: PayrollCreateManyInput | PayrollCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -27157,6 +27184,7 @@ export namespace Prisma {
      * The data used to create many Payrolls.
      */
     data: PayrollCreateManyInput | PayrollCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -28180,6 +28208,7 @@ export namespace Prisma {
      * The data used to create many PerformanceReviews.
      */
     data: PerformanceReviewCreateManyInput | PerformanceReviewCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -28194,6 +28223,7 @@ export namespace Prisma {
      * The data used to create many PerformanceReviews.
      */
     data: PerformanceReviewCreateManyInput | PerformanceReviewCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -29174,6 +29204,7 @@ export namespace Prisma {
      * The data used to create many Recruitments.
      */
     data: RecruitmentCreateManyInput | RecruitmentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -29188,6 +29219,7 @@ export namespace Prisma {
      * The data used to create many Recruitments.
      */
     data: RecruitmentCreateManyInput | RecruitmentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -30191,6 +30223,7 @@ export namespace Prisma {
      * The data used to create many TrainingRecords.
      */
     data: TrainingRecordCreateManyInput | TrainingRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -30205,6 +30238,7 @@ export namespace Prisma {
      * The data used to create many TrainingRecords.
      */
     data: TrainingRecordCreateManyInput | TrainingRecordCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -31496,6 +31530,7 @@ export namespace Prisma {
      * The data used to create many Patients.
      */
     data: PatientCreateManyInput | PatientCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -31510,6 +31545,7 @@ export namespace Prisma {
      * The data used to create many Patients.
      */
     data: PatientCreateManyInput | PatientCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -32791,6 +32827,7 @@ export namespace Prisma {
      * The data used to create many PatientAccounts.
      */
     data: PatientAccountCreateManyInput | PatientAccountCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -32805,6 +32842,7 @@ export namespace Prisma {
      * The data used to create many PatientAccounts.
      */
     data: PatientAccountCreateManyInput | PatientAccountCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -33770,6 +33808,7 @@ export namespace Prisma {
      * The data used to create many PatientVisits.
      */
     data: PatientVisitCreateManyInput | PatientVisitCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -33784,6 +33823,7 @@ export namespace Prisma {
      * The data used to create many PatientVisits.
      */
     data: PatientVisitCreateManyInput | PatientVisitCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -34865,6 +34905,7 @@ export namespace Prisma {
      * The data used to create many Appointments.
      */
     data: AppointmentCreateManyInput | AppointmentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -34879,6 +34920,7 @@ export namespace Prisma {
      * The data used to create many Appointments.
      */
     data: AppointmentCreateManyInput | AppointmentCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -35916,6 +35958,7 @@ export namespace Prisma {
      * The data used to create many MedicalRecords.
      */
     data: MedicalRecordCreateManyInput | MedicalRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -35930,6 +35973,7 @@ export namespace Prisma {
      * The data used to create many MedicalRecords.
      */
     data: MedicalRecordCreateManyInput | MedicalRecordCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -36957,6 +37001,7 @@ export namespace Prisma {
      * The data used to create many Prescriptions.
      */
     data: PrescriptionCreateManyInput | PrescriptionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -36971,6 +37016,7 @@ export namespace Prisma {
      * The data used to create many Prescriptions.
      */
     data: PrescriptionCreateManyInput | PrescriptionCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -38035,6 +38081,7 @@ export namespace Prisma {
      * The data used to create many PrescriptionItems.
      */
     data: PrescriptionItemCreateManyInput | PrescriptionItemCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -38049,6 +38096,7 @@ export namespace Prisma {
      * The data used to create many PrescriptionItems.
      */
     data: PrescriptionItemCreateManyInput | PrescriptionItemCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -39139,6 +39187,7 @@ export namespace Prisma {
      * The data used to create many Vitals.
      */
     data: VitalCreateManyInput | VitalCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -39153,6 +39202,7 @@ export namespace Prisma {
      * The data used to create many Vitals.
      */
     data: VitalCreateManyInput | VitalCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -40094,6 +40144,7 @@ export namespace Prisma {
      * The data used to create many Allergies.
      */
     data: AllergyCreateManyInput | AllergyCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -40108,6 +40159,7 @@ export namespace Prisma {
      * The data used to create many Allergies.
      */
     data: AllergyCreateManyInput | AllergyCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -41049,6 +41101,7 @@ export namespace Prisma {
      * The data used to create many Diagnoses.
      */
     data: DiagnosisCreateManyInput | DiagnosisCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -41063,6 +41116,7 @@ export namespace Prisma {
      * The data used to create many Diagnoses.
      */
     data: DiagnosisCreateManyInput | DiagnosisCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -42040,6 +42094,7 @@ export namespace Prisma {
      * The data used to create many Consents.
      */
     data: ConsentCreateManyInput | ConsentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -42054,6 +42109,7 @@ export namespace Prisma {
      * The data used to create many Consents.
      */
     data: ConsentCreateManyInput | ConsentCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -43083,6 +43139,7 @@ export namespace Prisma {
      * The data used to create many PatientInsurances.
      */
     data: PatientInsuranceCreateManyInput | PatientInsuranceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -43097,6 +43154,7 @@ export namespace Prisma {
      * The data used to create many PatientInsurances.
      */
     data: PatientInsuranceCreateManyInput | PatientInsuranceCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -44120,6 +44178,7 @@ export namespace Prisma {
      * The data used to create many Documents.
      */
     data: DocumentCreateManyInput | DocumentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -44134,6 +44193,7 @@ export namespace Prisma {
      * The data used to create many Documents.
      */
     data: DocumentCreateManyInput | DocumentCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -45139,6 +45199,7 @@ export namespace Prisma {
      * The data used to create many Wards.
      */
     data: WardCreateManyInput | WardCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -45153,6 +45214,7 @@ export namespace Prisma {
      * The data used to create many Wards.
      */
     data: WardCreateManyInput | WardCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -46150,6 +46212,7 @@ export namespace Prisma {
      * The data used to create many Beds.
      */
     data: BedCreateManyInput | BedCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -46164,6 +46227,7 @@ export namespace Prisma {
      * The data used to create many Beds.
      */
     data: BedCreateManyInput | BedCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -47197,6 +47261,7 @@ export namespace Prisma {
      * The data used to create many Admissions.
      */
     data: AdmissionCreateManyInput | AdmissionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -47211,6 +47276,7 @@ export namespace Prisma {
      * The data used to create many Admissions.
      */
     data: AdmissionCreateManyInput | AdmissionCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -48160,6 +48226,7 @@ export namespace Prisma {
      * The data used to create many BedTransfers.
      */
     data: BedTransferCreateManyInput | BedTransferCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -48174,6 +48241,7 @@ export namespace Prisma {
      * The data used to create many BedTransfers.
      */
     data: BedTransferCreateManyInput | BedTransferCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -49175,6 +49243,7 @@ export namespace Prisma {
      * The data used to create many EmergencyCases.
      */
     data: EmergencyCaseCreateManyInput | EmergencyCaseCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -49189,6 +49258,7 @@ export namespace Prisma {
      * The data used to create many EmergencyCases.
      */
     data: EmergencyCaseCreateManyInput | EmergencyCaseCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -50122,6 +50192,7 @@ export namespace Prisma {
      * The data used to create many Ambulances.
      */
     data: AmbulanceCreateManyInput | AmbulanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -50136,6 +50207,7 @@ export namespace Prisma {
      * The data used to create many Ambulances.
      */
     data: AmbulanceCreateManyInput | AmbulanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -51044,6 +51116,7 @@ export namespace Prisma {
      * The data used to create many OperatingTheaters.
      */
     data: OperatingTheaterCreateManyInput | OperatingTheaterCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -51058,6 +51131,7 @@ export namespace Prisma {
      * The data used to create many OperatingTheaters.
      */
     data: OperatingTheaterCreateManyInput | OperatingTheaterCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -52145,6 +52219,7 @@ export namespace Prisma {
      * The data used to create many Surgeries.
      */
     data: SurgeryCreateManyInput | SurgeryCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -52159,6 +52234,7 @@ export namespace Prisma {
      * The data used to create many Surgeries.
      */
     data: SurgeryCreateManyInput | SurgeryCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -53084,6 +53160,7 @@ export namespace Prisma {
      * The data used to create many SurgeryTeams.
      */
     data: SurgeryTeamCreateManyInput | SurgeryTeamCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -53098,6 +53175,7 @@ export namespace Prisma {
      * The data used to create many SurgeryTeams.
      */
     data: SurgeryTeamCreateManyInput | SurgeryTeamCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -54112,6 +54190,7 @@ export namespace Prisma {
      * The data used to create many LabTests.
      */
     data: LabTestCreateManyInput | LabTestCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -54126,6 +54205,7 @@ export namespace Prisma {
      * The data used to create many LabTests.
      */
     data: LabTestCreateManyInput | LabTestCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -55129,6 +55209,7 @@ export namespace Prisma {
      * The data used to create many LabOrders.
      */
     data: LabOrderCreateManyInput | LabOrderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -55143,6 +55224,7 @@ export namespace Prisma {
      * The data used to create many LabOrders.
      */
     data: LabOrderCreateManyInput | LabOrderCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -56118,6 +56200,7 @@ export namespace Prisma {
      * The data used to create many LabOrderItems.
      */
     data: LabOrderItemCreateManyInput | LabOrderItemCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -56132,6 +56215,7 @@ export namespace Prisma {
      * The data used to create many LabOrderItems.
      */
     data: LabOrderItemCreateManyInput | LabOrderItemCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -57149,6 +57233,7 @@ export namespace Prisma {
      * The data used to create many RadiologyOrders.
      */
     data: RadiologyOrderCreateManyInput | RadiologyOrderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -57163,6 +57248,7 @@ export namespace Prisma {
      * The data used to create many RadiologyOrders.
      */
     data: RadiologyOrderCreateManyInput | RadiologyOrderCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -58112,6 +58198,7 @@ export namespace Prisma {
      * The data used to create many ImagingStudies.
      */
     data: ImagingStudyCreateManyInput | ImagingStudyCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -58126,6 +58213,7 @@ export namespace Prisma {
      * The data used to create many ImagingStudies.
      */
     data: ImagingStudyCreateManyInput | ImagingStudyCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -59055,6 +59143,7 @@ export namespace Prisma {
      * The data used to create many Specimen.
      */
     data: SpecimenCreateManyInput | SpecimenCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -59069,6 +59158,7 @@ export namespace Prisma {
      * The data used to create many Specimen.
      */
     data: SpecimenCreateManyInput | SpecimenCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -60013,6 +60103,7 @@ export namespace Prisma {
      * The data used to create many QCSamples.
      */
     data: QCSampleCreateManyInput | QCSampleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -60027,6 +60118,7 @@ export namespace Prisma {
      * The data used to create many QCSamples.
      */
     data: QCSampleCreateManyInput | QCSampleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -61093,6 +61185,7 @@ export namespace Prisma {
      * The data used to create many Medicines.
      */
     data: MedicineCreateManyInput | MedicineCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -61107,6 +61200,7 @@ export namespace Prisma {
      * The data used to create many Medicines.
      */
     data: MedicineCreateManyInput | MedicineCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -62174,6 +62268,7 @@ export namespace Prisma {
      * The data used to create many MedicineBatches.
      */
     data: MedicineBatchCreateManyInput | MedicineBatchCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -62188,6 +62283,7 @@ export namespace Prisma {
      * The data used to create many MedicineBatches.
      */
     data: MedicineBatchCreateManyInput | MedicineBatchCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -63186,6 +63282,7 @@ export namespace Prisma {
      * The data used to create many Suppliers.
      */
     data: SupplierCreateManyInput | SupplierCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -63200,6 +63297,7 @@ export namespace Prisma {
      * The data used to create many Suppliers.
      */
     data: SupplierCreateManyInput | SupplierCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -64221,6 +64319,7 @@ export namespace Prisma {
      * The data used to create many PurchaseOrders.
      */
     data: PurchaseOrderCreateManyInput | PurchaseOrderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -64235,6 +64334,7 @@ export namespace Prisma {
      * The data used to create many PurchaseOrders.
      */
     data: PurchaseOrderCreateManyInput | PurchaseOrderCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -65216,6 +65316,7 @@ export namespace Prisma {
      * The data used to create many PurchaseOrderItems.
      */
     data: PurchaseOrderItemCreateManyInput | PurchaseOrderItemCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -65230,6 +65331,7 @@ export namespace Prisma {
      * The data used to create many PurchaseOrderItems.
      */
     data: PurchaseOrderItemCreateManyInput | PurchaseOrderItemCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -66205,6 +66307,7 @@ export namespace Prisma {
      * The data used to create many StockMovements.
      */
     data: StockMovementCreateManyInput | StockMovementCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -66219,6 +66322,7 @@ export namespace Prisma {
      * The data used to create many StockMovements.
      */
     data: StockMovementCreateManyInput | StockMovementCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -67284,6 +67388,7 @@ export namespace Prisma {
      * The data used to create many Invoices.
      */
     data: InvoiceCreateManyInput | InvoiceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -67298,6 +67403,7 @@ export namespace Prisma {
      * The data used to create many Invoices.
      */
     data: InvoiceCreateManyInput | InvoiceCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -68341,6 +68447,7 @@ export namespace Prisma {
      * The data used to create many InvoiceItems.
      */
     data: InvoiceItemCreateManyInput | InvoiceItemCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -68355,6 +68462,7 @@ export namespace Prisma {
      * The data used to create many InvoiceItems.
      */
     data: InvoiceItemCreateManyInput | InvoiceItemCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -69378,6 +69486,7 @@ export namespace Prisma {
      * The data used to create many Payments.
      */
     data: PaymentCreateManyInput | PaymentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -69392,6 +69501,7 @@ export namespace Prisma {
      * The data used to create many Payments.
      */
     data: PaymentCreateManyInput | PaymentCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -70375,6 +70485,7 @@ export namespace Prisma {
      * The data used to create many Refunds.
      */
     data: RefundCreateManyInput | RefundCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -70389,6 +70500,7 @@ export namespace Prisma {
      * The data used to create many Refunds.
      */
     data: RefundCreateManyInput | RefundCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -71337,6 +71449,7 @@ export namespace Prisma {
      * The data used to create many InsuranceProviders.
      */
     data: InsuranceProviderCreateManyInput | InsuranceProviderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -71351,6 +71464,7 @@ export namespace Prisma {
      * The data used to create many InsuranceProviders.
      */
     data: InsuranceProviderCreateManyInput | InsuranceProviderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -72428,6 +72542,7 @@ export namespace Prisma {
      * The data used to create many InsuranceClaims.
      */
     data: InsuranceClaimCreateManyInput | InsuranceClaimCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -72442,6 +72557,7 @@ export namespace Prisma {
      * The data used to create many InsuranceClaims.
      */
     data: InsuranceClaimCreateManyInput | InsuranceClaimCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -73383,6 +73499,7 @@ export namespace Prisma {
      * The data used to create many PayerContracts.
      */
     data: PayerContractCreateManyInput | PayerContractCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -73397,6 +73514,7 @@ export namespace Prisma {
      * The data used to create many PayerContracts.
      */
     data: PayerContractCreateManyInput | PayerContractCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -74377,6 +74495,7 @@ export namespace Prisma {
      * The data used to create many FixedAssets.
      */
     data: FixedAssetCreateManyInput | FixedAssetCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -74391,6 +74510,7 @@ export namespace Prisma {
      * The data used to create many FixedAssets.
      */
     data: FixedAssetCreateManyInput | FixedAssetCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -75354,6 +75474,7 @@ export namespace Prisma {
      * The data used to create many Budgets.
      */
     data: BudgetCreateManyInput | BudgetCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -75368,6 +75489,7 @@ export namespace Prisma {
      * The data used to create many Budgets.
      */
     data: BudgetCreateManyInput | BudgetCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -76312,6 +76434,7 @@ export namespace Prisma {
      * The data used to create many QualityIndicators.
      */
     data: QualityIndicatorCreateManyInput | QualityIndicatorCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -76326,6 +76449,7 @@ export namespace Prisma {
      * The data used to create many QualityIndicators.
      */
     data: QualityIndicatorCreateManyInput | QualityIndicatorCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -77234,6 +77358,7 @@ export namespace Prisma {
      * The data used to create many QualityAudits.
      */
     data: QualityAuditCreateManyInput | QualityAuditCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -77248,6 +77373,7 @@ export namespace Prisma {
      * The data used to create many QualityAudits.
      */
     data: QualityAuditCreateManyInput | QualityAuditCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -78158,6 +78284,7 @@ export namespace Prisma {
      * The data used to create many CAPAS.
      */
     data: CAPACreateManyInput | CAPACreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -78172,6 +78299,7 @@ export namespace Prisma {
      * The data used to create many CAPAS.
      */
     data: CAPACreateManyInput | CAPACreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -79058,6 +79186,7 @@ export namespace Prisma {
      * The data used to create many Incidents.
      */
     data: IncidentCreateManyInput | IncidentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -79072,6 +79201,7 @@ export namespace Prisma {
      * The data used to create many Incidents.
      */
     data: IncidentCreateManyInput | IncidentCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -79970,6 +80100,7 @@ export namespace Prisma {
      * The data used to create many Grievances.
      */
     data: GrievanceCreateManyInput | GrievanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -79984,6 +80115,7 @@ export namespace Prisma {
      * The data used to create many Grievances.
      */
     data: GrievanceCreateManyInput | GrievanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -80896,6 +81028,7 @@ export namespace Prisma {
      * The data used to create many Feedbacks.
      */
     data: FeedbackCreateManyInput | FeedbackCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -80910,6 +81043,7 @@ export namespace Prisma {
      * The data used to create many Feedbacks.
      */
     data: FeedbackCreateManyInput | FeedbackCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -81822,6 +81956,7 @@ export namespace Prisma {
      * The data used to create many ClinicalAudits.
      */
     data: ClinicalAuditCreateManyInput | ClinicalAuditCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -81836,6 +81971,7 @@ export namespace Prisma {
      * The data used to create many ClinicalAudits.
      */
     data: ClinicalAuditCreateManyInput | ClinicalAuditCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -82710,6 +82846,7 @@ export namespace Prisma {
      * The data used to create many IntegrationEndpoints.
      */
     data: IntegrationEndpointCreateManyInput | IntegrationEndpointCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -82724,6 +82861,7 @@ export namespace Prisma {
      * The data used to create many IntegrationEndpoints.
      */
     data: IntegrationEndpointCreateManyInput | IntegrationEndpointCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -83586,6 +83724,7 @@ export namespace Prisma {
      * The data used to create many HL7Messages.
      */
     data: HL7MessageCreateManyInput | HL7MessageCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -83600,6 +83739,7 @@ export namespace Prisma {
      * The data used to create many HL7Messages.
      */
     data: HL7MessageCreateManyInput | HL7MessageCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -84462,6 +84602,7 @@ export namespace Prisma {
      * The data used to create many FHIRResources.
      */
     data: FHIRResourceCreateManyInput | FHIRResourceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -84476,6 +84617,7 @@ export namespace Prisma {
      * The data used to create many FHIRResources.
      */
     data: FHIRResourceCreateManyInput | FHIRResourceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -85384,6 +85526,7 @@ export namespace Prisma {
      * The data used to create many MPI_Matches.
      */
     data: MPI_MatchCreateManyInput | MPI_MatchCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -85398,6 +85541,7 @@ export namespace Prisma {
      * The data used to create many MPI_Matches.
      */
     data: MPI_MatchCreateManyInput | MPI_MatchCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -86272,6 +86416,7 @@ export namespace Prisma {
      * The data used to create many DeviceFeeds.
      */
     data: DeviceFeedCreateManyInput | DeviceFeedCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -86286,6 +86431,7 @@ export namespace Prisma {
      * The data used to create many DeviceFeeds.
      */
     data: DeviceFeedCreateManyInput | DeviceFeedCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -87198,6 +87344,7 @@ export namespace Prisma {
      * The data used to create many ICURecords.
      */
     data: ICURecordCreateManyInput | ICURecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -87212,6 +87359,7 @@ export namespace Prisma {
      * The data used to create many ICURecords.
      */
     data: ICURecordCreateManyInput | ICURecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -88140,6 +88288,7 @@ export namespace Prisma {
      * The data used to create many VentilatorLogs.
      */
     data: VentilatorLogCreateManyInput | VentilatorLogCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -88154,6 +88303,7 @@ export namespace Prisma {
      * The data used to create many VentilatorLogs.
      */
     data: VentilatorLogCreateManyInput | VentilatorLogCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -89074,6 +89224,7 @@ export namespace Prisma {
      * The data used to create many DialysisSessions.
      */
     data: DialysisSessionCreateManyInput | DialysisSessionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -89088,6 +89239,7 @@ export namespace Prisma {
      * The data used to create many DialysisSessions.
      */
     data: DialysisSessionCreateManyInput | DialysisSessionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -90024,6 +90176,7 @@ export namespace Prisma {
      * The data used to create many ChemoProtocols.
      */
     data: ChemoProtocolCreateManyInput | ChemoProtocolCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -90038,6 +90191,7 @@ export namespace Prisma {
      * The data used to create many ChemoProtocols.
      */
     data: ChemoProtocolCreateManyInput | ChemoProtocolCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -90974,6 +91128,7 @@ export namespace Prisma {
      * The data used to create many PregnancyRecords.
      */
     data: PregnancyRecordCreateManyInput | PregnancyRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -90988,6 +91143,7 @@ export namespace Prisma {
      * The data used to create many PregnancyRecords.
      */
     data: PregnancyRecordCreateManyInput | PregnancyRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -91928,6 +92084,7 @@ export namespace Prisma {
      * The data used to create many AntenatalVisits.
      */
     data: AntenatalVisitCreateManyInput | AntenatalVisitCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -91942,6 +92099,7 @@ export namespace Prisma {
      * The data used to create many AntenatalVisits.
      */
     data: AntenatalVisitCreateManyInput | AntenatalVisitCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -92850,6 +93008,7 @@ export namespace Prisma {
      * The data used to create many ToothCharts.
      */
     data: ToothChartCreateManyInput | ToothChartCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -92864,6 +93023,7 @@ export namespace Prisma {
      * The data used to create many ToothCharts.
      */
     data: ToothChartCreateManyInput | ToothChartCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -93800,6 +93960,7 @@ export namespace Prisma {
      * The data used to create many EyeRecords.
      */
     data: EyeRecordCreateManyInput | EyeRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -93814,6 +93975,7 @@ export namespace Prisma {
      * The data used to create many EyeRecords.
      */
     data: EyeRecordCreateManyInput | EyeRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -94688,6 +94850,7 @@ export namespace Prisma {
      * The data used to create many PhysioSessions.
      */
     data: PhysioSessionCreateManyInput | PhysioSessionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -94702,6 +94865,7 @@ export namespace Prisma {
      * The data used to create many PhysioSessions.
      */
     data: PhysioSessionCreateManyInput | PhysioSessionCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -95576,6 +95740,7 @@ export namespace Prisma {
      * The data used to create many DietOrders.
      */
     data: DietOrderCreateManyInput | DietOrderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -95590,6 +95755,7 @@ export namespace Prisma {
      * The data used to create many DietOrders.
      */
     data: DietOrderCreateManyInput | DietOrderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -96464,6 +96630,7 @@ export namespace Prisma {
      * The data used to create many BloodDonors.
      */
     data: BloodDonorCreateManyInput | BloodDonorCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -96478,6 +96645,7 @@ export namespace Prisma {
      * The data used to create many BloodDonors.
      */
     data: BloodDonorCreateManyInput | BloodDonorCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -97352,6 +97520,7 @@ export namespace Prisma {
      * The data used to create many BloodUnits.
      */
     data: BloodUnitCreateManyInput | BloodUnitCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -97366,6 +97535,7 @@ export namespace Prisma {
      * The data used to create many BloodUnits.
      */
     data: BloodUnitCreateManyInput | BloodUnitCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -98228,6 +98398,7 @@ export namespace Prisma {
      * The data used to create many Crossmatches.
      */
     data: CrossmatchCreateManyInput | CrossmatchCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -98242,6 +98413,7 @@ export namespace Prisma {
      * The data used to create many Crossmatches.
      */
     data: CrossmatchCreateManyInput | CrossmatchCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -99116,6 +99288,7 @@ export namespace Prisma {
      * The data used to create many EndoscopyProcedures.
      */
     data: EndoscopyProcedureCreateManyInput | EndoscopyProcedureCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -99130,6 +99303,7 @@ export namespace Prisma {
      * The data used to create many EndoscopyProcedures.
      */
     data: EndoscopyProcedureCreateManyInput | EndoscopyProcedureCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -99992,6 +100166,7 @@ export namespace Prisma {
      * The data used to create many CardiologyStudies.
      */
     data: CardiologyStudyCreateManyInput | CardiologyStudyCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -100006,6 +100181,7 @@ export namespace Prisma {
      * The data used to create many CardiologyStudies.
      */
     data: CardiologyStudyCreateManyInput | CardiologyStudyCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -100868,6 +101044,7 @@ export namespace Prisma {
      * The data used to create many NursingCarePlans.
      */
     data: NursingCarePlanCreateManyInput | NursingCarePlanCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -100882,6 +101059,7 @@ export namespace Prisma {
      * The data used to create many NursingCarePlans.
      */
     data: NursingCarePlanCreateManyInput | NursingCarePlanCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -101756,6 +101934,7 @@ export namespace Prisma {
      * The data used to create many MARRecords.
      */
     data: MARRecordCreateManyInput | MARRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -101770,6 +101949,7 @@ export namespace Prisma {
      * The data used to create many MARRecords.
      */
     data: MARRecordCreateManyInput | MARRecordCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -102632,6 +102812,7 @@ export namespace Prisma {
      * The data used to create many CSSDCycles.
      */
     data: CSSDCycleCreateManyInput | CSSDCycleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -102646,6 +102827,7 @@ export namespace Prisma {
      * The data used to create many CSSDCycles.
      */
     data: CSSDCycleCreateManyInput | CSSDCycleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -103508,6 +103690,7 @@ export namespace Prisma {
      * The data used to create many InstrumentSets.
      */
     data: InstrumentSetCreateManyInput | InstrumentSetCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -103522,6 +103705,7 @@ export namespace Prisma {
      * The data used to create many InstrumentSets.
      */
     data: InstrumentSetCreateManyInput | InstrumentSetCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -104384,6 +104568,7 @@ export namespace Prisma {
      * The data used to create many InfectionSurveillances.
      */
     data: InfectionSurveillanceCreateManyInput | InfectionSurveillanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -104398,6 +104583,7 @@ export namespace Prisma {
      * The data used to create many InfectionSurveillances.
      */
     data: InfectionSurveillanceCreateManyInput | InfectionSurveillanceCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -105272,6 +105458,7 @@ export namespace Prisma {
      * The data used to create many BiomedicalAssets.
      */
     data: BiomedicalAssetCreateManyInput | BiomedicalAssetCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -105286,6 +105473,7 @@ export namespace Prisma {
      * The data used to create many BiomedicalAssets.
      */
     data: BiomedicalAssetCreateManyInput | BiomedicalAssetCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -106170,6 +106358,7 @@ export namespace Prisma {
      * The data used to create many DRGCodes.
      */
     data: DRGCodeCreateManyInput | DRGCodeCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -106184,6 +106373,7 @@ export namespace Prisma {
      * The data used to create many DRGCodes.
      */
     data: DRGCodeCreateManyInput | DRGCodeCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -107070,6 +107260,7 @@ export namespace Prisma {
      * The data used to create many Mortuaries.
      */
     data: MortuaryCreateManyInput | MortuaryCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -107084,6 +107275,7 @@ export namespace Prisma {
      * The data used to create many Mortuaries.
      */
     data: MortuaryCreateManyInput | MortuaryCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -107958,6 +108150,7 @@ export namespace Prisma {
      * The data used to create many HousekeepingTasks.
      */
     data: HousekeepingTaskCreateManyInput | HousekeepingTaskCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -107972,6 +108165,7 @@ export namespace Prisma {
      * The data used to create many HousekeepingTasks.
      */
     data: HousekeepingTaskCreateManyInput | HousekeepingTaskCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -108888,6 +109082,7 @@ export namespace Prisma {
      * The data used to create many LinenInventories.
      */
     data: LinenInventoryCreateManyInput | LinenInventoryCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -108902,6 +109097,7 @@ export namespace Prisma {
      * The data used to create many LinenInventories.
      */
     data: LinenInventoryCreateManyInput | LinenInventoryCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -109788,6 +109984,7 @@ export namespace Prisma {
      * The data used to create many VisitorLogs.
      */
     data: VisitorLogCreateManyInput | VisitorLogCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -109802,6 +109999,7 @@ export namespace Prisma {
      * The data used to create many VisitorLogs.
      */
     data: VisitorLogCreateManyInput | VisitorLogCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -110676,6 +110874,7 @@ export namespace Prisma {
      * The data used to create many FacilityWorkOrders.
      */
     data: FacilityWorkOrderCreateManyInput | FacilityWorkOrderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -110690,6 +110889,7 @@ export namespace Prisma {
      * The data used to create many FacilityWorkOrders.
      */
     data: FacilityWorkOrderCreateManyInput | FacilityWorkOrderCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -111552,6 +111752,7 @@ export namespace Prisma {
      * The data used to create many Vehicles.
      */
     data: VehicleCreateManyInput | VehicleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -111566,6 +111767,7 @@ export namespace Prisma {
      * The data used to create many Vehicles.
      */
     data: VehicleCreateManyInput | VehicleCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -112462,6 +112664,7 @@ export namespace Prisma {
      * The data used to create many CafeteriaMenus.
      */
     data: CafeteriaMenuCreateManyInput | CafeteriaMenuCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -112476,6 +112679,7 @@ export namespace Prisma {
      * The data used to create many CafeteriaMenus.
      */
     data: CafeteriaMenuCreateManyInput | CafeteriaMenuCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -113338,6 +113542,7 @@ export namespace Prisma {
      * The data used to create many ParkingSlots.
      */
     data: ParkingSlotCreateManyInput | ParkingSlotCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -113352,6 +113557,7 @@ export namespace Prisma {
      * The data used to create many ParkingSlots.
      */
     data: ParkingSlotCreateManyInput | ParkingSlotCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -114226,6 +114432,7 @@ export namespace Prisma {
      * The data used to create many Leads.
      */
     data: LeadCreateManyInput | LeadCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -114240,6 +114447,7 @@ export namespace Prisma {
      * The data used to create many Leads.
      */
     data: LeadCreateManyInput | LeadCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -115114,6 +115322,7 @@ export namespace Prisma {
      * The data used to create many Referrals.
      */
     data: ReferralCreateManyInput | ReferralCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -115128,6 +115337,7 @@ export namespace Prisma {
      * The data used to create many Referrals.
      */
     data: ReferralCreateManyInput | ReferralCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -116036,6 +116246,7 @@ export namespace Prisma {
      * The data used to create many Campaigns.
      */
     data: CampaignCreateManyInput | CampaignCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -116050,6 +116261,7 @@ export namespace Prisma {
      * The data used to create many Campaigns.
      */
     data: CampaignCreateManyInput | CampaignCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -116958,6 +117170,7 @@ export namespace Prisma {
      * The data used to create many HealthPackages.
      */
     data: HealthPackageCreateManyInput | HealthPackageCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -116972,6 +117185,7 @@ export namespace Prisma {
      * The data used to create many HealthPackages.
      */
     data: HealthPackageCreateManyInput | HealthPackageCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -117893,6 +118107,7 @@ export namespace Prisma {
      * The data used to create many Notifications.
      */
     data: NotificationCreateManyInput | NotificationCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -117907,6 +118122,7 @@ export namespace Prisma {
      * The data used to create many Notifications.
      */
     data: NotificationCreateManyInput | NotificationCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -118842,6 +119058,7 @@ export namespace Prisma {
      * The data used to create many Messages.
      */
     data: MessageCreateManyInput | MessageCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -118856,6 +119073,7 @@ export namespace Prisma {
      * The data used to create many Messages.
      */
     data: MessageCreateManyInput | MessageCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -119738,6 +119956,7 @@ export namespace Prisma {
      * The data used to create many Announcements.
      */
     data: AnnouncementCreateManyInput | AnnouncementCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -119752,6 +119971,7 @@ export namespace Prisma {
      * The data used to create many Announcements.
      */
     data: AnnouncementCreateManyInput | AnnouncementCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -120614,6 +120834,7 @@ export namespace Prisma {
      * The data used to create many Settings.
      */
     data: SettingCreateManyInput | SettingCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -120628,6 +120849,7 @@ export namespace Prisma {
      * The data used to create many Settings.
      */
     data: SettingCreateManyInput | SettingCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -121490,6 +121712,7 @@ export namespace Prisma {
      * The data used to create many Reports.
      */
     data: ReportCreateManyInput | ReportCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -121504,6 +121727,7 @@ export namespace Prisma {
      * The data used to create many Reports.
      */
     data: ReportCreateManyInput | ReportCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -122366,6 +122590,7 @@ export namespace Prisma {
      * The data used to create many Queues.
      */
     data: QueueCreateManyInput | QueueCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -122380,6 +122605,7 @@ export namespace Prisma {
      * The data used to create many Queues.
      */
     data: QueueCreateManyInput | QueueCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -123276,6 +123502,7 @@ export namespace Prisma {
      * The data used to create many BackupLogs.
      */
     data: BackupLogCreateManyInput | BackupLogCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -123290,6 +123517,7 @@ export namespace Prisma {
      * The data used to create many BackupLogs.
      */
     data: BackupLogCreateManyInput | BackupLogCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -124199,6 +124427,7 @@ export namespace Prisma {
      * The data used to create many Credentials.
      */
     data: CredentialCreateManyInput | CredentialCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -124213,6 +124442,7 @@ export namespace Prisma {
      * The data used to create many Credentials.
      */
     data: CredentialCreateManyInput | CredentialCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -125118,6 +125348,7 @@ export namespace Prisma {
      * The data used to create many Privileges.
      */
     data: PrivilegeCreateManyInput | PrivilegeCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -125132,6 +125363,7 @@ export namespace Prisma {
      * The data used to create many Privileges.
      */
     data: PrivilegeCreateManyInput | PrivilegeCreateManyInput[]
+    skipDuplicates?: boolean
     /**
      * Choose, which related nodes to fetch as well
      */
@@ -126068,6 +126300,7 @@ export namespace Prisma {
      * The data used to create many Branches.
      */
     data: BranchCreateManyInput | BranchCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -126082,6 +126315,7 @@ export namespace Prisma {
      * The data used to create many Branches.
      */
     data: BranchCreateManyInput | BranchCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -127066,6 +127300,7 @@ export namespace Prisma {
      * The data used to create many TaxFilings.
      */
     data: TaxFilingCreateManyInput | TaxFilingCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -127080,6 +127315,7 @@ export namespace Prisma {
      * The data used to create many TaxFilings.
      */
     data: TaxFilingCreateManyInput | TaxFilingCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -127980,6 +128216,7 @@ export namespace Prisma {
      * The data used to create many DisasterRecoveryDrills.
      */
     data: DisasterRecoveryDrillCreateManyInput | DisasterRecoveryDrillCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -127994,6 +128231,7 @@ export namespace Prisma {
      * The data used to create many DisasterRecoveryDrills.
      */
     data: DisasterRecoveryDrillCreateManyInput | DisasterRecoveryDrillCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -129084,6 +129322,7 @@ export namespace Prisma {
      * The data used to create many HospitalProfiles.
      */
     data: HospitalProfileCreateManyInput | HospitalProfileCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -129098,6 +129337,7 @@ export namespace Prisma {
      * The data used to create many HospitalProfiles.
      */
     data: HospitalProfileCreateManyInput | HospitalProfileCreateManyInput[]
+    skipDuplicates?: boolean
   }
 
   /**
@@ -129194,6 +129434,9 @@ export namespace Prisma {
    */
 
   export const TransactionIsolationLevel: {
+    ReadUncommitted: 'ReadUncommitted',
+    ReadCommitted: 'ReadCommitted',
+    RepeatableRead: 'RepeatableRead',
     Serializable: 'Serializable'
   };
 
@@ -130903,6 +131146,14 @@ export namespace Prisma {
   export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
 
 
+  export const QueryMode: {
+    default: 'default',
+    insensitive: 'insensitive'
+  };
+
+  export type QueryMode = (typeof QueryMode)[keyof typeof QueryMode]
+
+
   export const NullsOrder: {
     first: 'first',
     last: 'last'
@@ -130924,6 +131175,13 @@ export namespace Prisma {
 
 
   /**
+   * Reference to a field of type 'String[]'
+   */
+  export type ListStringFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'String[]'>
+    
+
+
+  /**
    * Reference to a field of type 'Boolean'
    */
   export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Boolean'>
@@ -130938,6 +131196,13 @@ export namespace Prisma {
 
 
   /**
+   * Reference to a field of type 'DateTime[]'
+   */
+  export type ListDateTimeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'DateTime[]'>
+    
+
+
+  /**
    * Reference to a field of type 'Float'
    */
   export type FloatFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Float'>
@@ -130945,9 +131210,23 @@ export namespace Prisma {
 
 
   /**
+   * Reference to a field of type 'Float[]'
+   */
+  export type ListFloatFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Float[]'>
+    
+
+
+  /**
    * Reference to a field of type 'Int'
    */
   export type IntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int'>
+    
+
+
+  /**
+   * Reference to a field of type 'Int[]'
+   */
+  export type ListIntFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Int[]'>
     
   /**
    * Deep Input Types
@@ -149170,8 +149449,8 @@ export namespace Prisma {
 
   export type StringFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel>
-    in?: string[]
-    notIn?: string[]
+    in?: string[] | ListStringFieldRefInput<$PrismaModel>
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel>
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -149179,13 +149458,14 @@ export namespace Prisma {
     contains?: string | StringFieldRefInput<$PrismaModel>
     startsWith?: string | StringFieldRefInput<$PrismaModel>
     endsWith?: string | StringFieldRefInput<$PrismaModel>
+    mode?: QueryMode
     not?: NestedStringFilter<$PrismaModel> | string
   }
 
   export type StringNullableFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel> | null
-    in?: string[] | null
-    notIn?: string[] | null
+    in?: string[] | ListStringFieldRefInput<$PrismaModel> | null
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel> | null
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -149193,6 +149473,7 @@ export namespace Prisma {
     contains?: string | StringFieldRefInput<$PrismaModel>
     startsWith?: string | StringFieldRefInput<$PrismaModel>
     endsWith?: string | StringFieldRefInput<$PrismaModel>
+    mode?: QueryMode
     not?: NestedStringNullableFilter<$PrismaModel> | string | null
   }
 
@@ -149203,8 +149484,8 @@ export namespace Prisma {
 
   export type DateTimeNullableFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel> | null
-    in?: Date[] | string[] | null
-    notIn?: Date[] | string[] | null
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -149214,8 +149495,8 @@ export namespace Prisma {
 
   export type DateTimeFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel>
-    in?: Date[] | string[]
-    notIn?: Date[] | string[]
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -149348,8 +149629,8 @@ export namespace Prisma {
 
   export type StringWithAggregatesFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel>
-    in?: string[]
-    notIn?: string[]
+    in?: string[] | ListStringFieldRefInput<$PrismaModel>
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel>
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -149357,6 +149638,7 @@ export namespace Prisma {
     contains?: string | StringFieldRefInput<$PrismaModel>
     startsWith?: string | StringFieldRefInput<$PrismaModel>
     endsWith?: string | StringFieldRefInput<$PrismaModel>
+    mode?: QueryMode
     not?: NestedStringWithAggregatesFilter<$PrismaModel> | string
     _count?: NestedIntFilter<$PrismaModel>
     _min?: NestedStringFilter<$PrismaModel>
@@ -149365,8 +149647,8 @@ export namespace Prisma {
 
   export type StringNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel> | null
-    in?: string[] | null
-    notIn?: string[] | null
+    in?: string[] | ListStringFieldRefInput<$PrismaModel> | null
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel> | null
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -149374,6 +149656,7 @@ export namespace Prisma {
     contains?: string | StringFieldRefInput<$PrismaModel>
     startsWith?: string | StringFieldRefInput<$PrismaModel>
     endsWith?: string | StringFieldRefInput<$PrismaModel>
+    mode?: QueryMode
     not?: NestedStringNullableWithAggregatesFilter<$PrismaModel> | string | null
     _count?: NestedIntNullableFilter<$PrismaModel>
     _min?: NestedStringNullableFilter<$PrismaModel>
@@ -149390,8 +149673,8 @@ export namespace Prisma {
 
   export type DateTimeNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel> | null
-    in?: Date[] | string[] | null
-    notIn?: Date[] | string[] | null
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -149404,8 +149687,8 @@ export namespace Prisma {
 
   export type DateTimeWithAggregatesFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel>
-    in?: Date[] | string[]
-    notIn?: Date[] | string[]
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -149593,8 +149876,8 @@ export namespace Prisma {
 
   export type FloatFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel>
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -149674,8 +149957,8 @@ export namespace Prisma {
 
   export type FloatWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel>
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -150076,8 +150359,8 @@ export namespace Prisma {
 
   export type IntFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListIntFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel>
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -150143,8 +150426,8 @@ export namespace Prisma {
 
   export type IntWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListIntFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel>
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -150405,8 +150688,8 @@ export namespace Prisma {
 
   export type FloatNullableFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -150466,8 +150749,8 @@ export namespace Prisma {
 
   export type FloatNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -150783,8 +151066,8 @@ export namespace Prisma {
 
   export type IntNullableFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListIntFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel> | null
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -150858,8 +151141,8 @@ export namespace Prisma {
 
   export type IntNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListIntFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel> | null
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -158677,8 +158960,8 @@ export namespace Prisma {
 
   export type NestedStringFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel>
-    in?: string[]
-    notIn?: string[]
+    in?: string[] | ListStringFieldRefInput<$PrismaModel>
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel>
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -158691,8 +158974,8 @@ export namespace Prisma {
 
   export type NestedStringNullableFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel> | null
-    in?: string[] | null
-    notIn?: string[] | null
+    in?: string[] | ListStringFieldRefInput<$PrismaModel> | null
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel> | null
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -158710,8 +158993,8 @@ export namespace Prisma {
 
   export type NestedDateTimeNullableFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel> | null
-    in?: Date[] | string[] | null
-    notIn?: Date[] | string[] | null
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -158721,8 +159004,8 @@ export namespace Prisma {
 
   export type NestedDateTimeFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel>
-    in?: Date[] | string[]
-    notIn?: Date[] | string[]
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -158732,8 +159015,8 @@ export namespace Prisma {
 
   export type NestedStringWithAggregatesFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel>
-    in?: string[]
-    notIn?: string[]
+    in?: string[] | ListStringFieldRefInput<$PrismaModel>
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel>
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -158749,8 +159032,8 @@ export namespace Prisma {
 
   export type NestedIntFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListIntFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel>
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -158760,8 +159043,8 @@ export namespace Prisma {
 
   export type NestedStringNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: string | StringFieldRefInput<$PrismaModel> | null
-    in?: string[] | null
-    notIn?: string[] | null
+    in?: string[] | ListStringFieldRefInput<$PrismaModel> | null
+    notIn?: string[] | ListStringFieldRefInput<$PrismaModel> | null
     lt?: string | StringFieldRefInput<$PrismaModel>
     lte?: string | StringFieldRefInput<$PrismaModel>
     gt?: string | StringFieldRefInput<$PrismaModel>
@@ -158777,8 +159060,8 @@ export namespace Prisma {
 
   export type NestedIntNullableFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListIntFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel> | null
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -158796,8 +159079,8 @@ export namespace Prisma {
 
   export type NestedDateTimeNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel> | null
-    in?: Date[] | string[] | null
-    notIn?: Date[] | string[] | null
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel> | null
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -158810,8 +159093,8 @@ export namespace Prisma {
 
   export type NestedDateTimeWithAggregatesFilter<$PrismaModel = never> = {
     equals?: Date | string | DateTimeFieldRefInput<$PrismaModel>
-    in?: Date[] | string[]
-    notIn?: Date[] | string[]
+    in?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
+    notIn?: Date[] | string[] | ListDateTimeFieldRefInput<$PrismaModel>
     lt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     lte?: Date | string | DateTimeFieldRefInput<$PrismaModel>
     gt?: Date | string | DateTimeFieldRefInput<$PrismaModel>
@@ -158824,8 +159107,8 @@ export namespace Prisma {
 
   export type NestedFloatFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel>
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -158835,8 +159118,8 @@ export namespace Prisma {
 
   export type NestedFloatWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel>
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -158851,8 +159134,8 @@ export namespace Prisma {
 
   export type NestedIntWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel>
-    in?: number[]
-    notIn?: number[]
+    in?: number[] | ListIntFieldRefInput<$PrismaModel>
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel>
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -158867,8 +159150,8 @@ export namespace Prisma {
 
   export type NestedFloatNullableFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -158878,8 +159161,8 @@ export namespace Prisma {
 
   export type NestedFloatNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | FloatFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListFloatFieldRefInput<$PrismaModel> | null
     lt?: number | FloatFieldRefInput<$PrismaModel>
     lte?: number | FloatFieldRefInput<$PrismaModel>
     gt?: number | FloatFieldRefInput<$PrismaModel>
@@ -158894,8 +159177,8 @@ export namespace Prisma {
 
   export type NestedIntNullableWithAggregatesFilter<$PrismaModel = never> = {
     equals?: number | IntFieldRefInput<$PrismaModel> | null
-    in?: number[] | null
-    notIn?: number[] | null
+    in?: number[] | ListIntFieldRefInput<$PrismaModel> | null
+    notIn?: number[] | ListIntFieldRefInput<$PrismaModel> | null
     lt?: number | IntFieldRefInput<$PrismaModel>
     lte?: number | IntFieldRefInput<$PrismaModel>
     gt?: number | IntFieldRefInput<$PrismaModel>
@@ -158927,6 +159210,7 @@ export namespace Prisma {
 
   export type UserRoleCreateManyUserInputEnvelope = {
     data: UserRoleCreateManyUserInput | UserRoleCreateManyUserInput[]
+    skipDuplicates?: boolean
   }
 
   export type AuditLogCreateWithoutUserInput = {
@@ -158960,6 +159244,7 @@ export namespace Prisma {
 
   export type AuditLogCreateManyUserInputEnvelope = {
     data: AuditLogCreateManyUserInput | AuditLogCreateManyUserInput[]
+    skipDuplicates?: boolean
   }
 
   export type EmployeeCreateWithoutUserInput = {
@@ -159101,6 +159386,7 @@ export namespace Prisma {
 
   export type NotificationCreateManyUserInputEnvelope = {
     data: NotificationCreateManyUserInput | NotificationCreateManyUserInput[]
+    skipDuplicates?: boolean
   }
 
   export type MessageCreateWithoutSenderInput = {
@@ -159126,6 +159412,7 @@ export namespace Prisma {
 
   export type MessageCreateManySenderInputEnvelope = {
     data: MessageCreateManySenderInput | MessageCreateManySenderInput[]
+    skipDuplicates?: boolean
   }
 
   export type MessageCreateWithoutReceiverInput = {
@@ -159151,6 +159438,7 @@ export namespace Prisma {
 
   export type MessageCreateManyReceiverInputEnvelope = {
     data: MessageCreateManyReceiverInput | MessageCreateManyReceiverInput[]
+    skipDuplicates?: boolean
   }
 
   export type BranchCreateWithoutUsersInput = {
@@ -159489,6 +159777,7 @@ export namespace Prisma {
 
   export type UserRoleCreateManyRoleInputEnvelope = {
     data: UserRoleCreateManyRoleInput | UserRoleCreateManyRoleInput[]
+    skipDuplicates?: boolean
   }
 
   export type RolePermissionCreateWithoutRoleInput = {
@@ -159510,6 +159799,7 @@ export namespace Prisma {
 
   export type RolePermissionCreateManyRoleInputEnvelope = {
     data: RolePermissionCreateManyRoleInput | RolePermissionCreateManyRoleInput[]
+    skipDuplicates?: boolean
   }
 
   export type UserRoleUpsertWithWhereUniqueWithoutRoleInput = {
@@ -159573,6 +159863,7 @@ export namespace Prisma {
 
   export type RolePermissionCreateManyPermissionInputEnvelope = {
     data: RolePermissionCreateManyPermissionInput | RolePermissionCreateManyPermissionInput[]
+    skipDuplicates?: boolean
   }
 
   export type RolePermissionUpsertWithWhereUniqueWithoutPermissionInput = {
@@ -160102,6 +160393,7 @@ export namespace Prisma {
 
   export type EmployeeCreateManyDepartmentInputEnvelope = {
     data: EmployeeCreateManyDepartmentInput | EmployeeCreateManyDepartmentInput[]
+    skipDuplicates?: boolean
   }
 
   export type BudgetCreateWithoutDepartmentInput = {
@@ -160129,6 +160421,7 @@ export namespace Prisma {
 
   export type BudgetCreateManyDepartmentInputEnvelope = {
     data: BudgetCreateManyDepartmentInput | BudgetCreateManyDepartmentInput[]
+    skipDuplicates?: boolean
   }
 
   export type BranchCreateWithoutDepartmentsInput = {
@@ -160562,6 +160855,7 @@ export namespace Prisma {
 
   export type EmployeeCreateManyManagerInputEnvelope = {
     data: EmployeeCreateManyManagerInput | EmployeeCreateManyManagerInput[]
+    skipDuplicates?: boolean
   }
 
   export type AttendanceCreateWithoutEmployeeInput = {
@@ -160595,6 +160889,7 @@ export namespace Prisma {
 
   export type AttendanceCreateManyEmployeeInputEnvelope = {
     data: AttendanceCreateManyEmployeeInput | AttendanceCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type LeaveRequestCreateWithoutEmployeeInput = {
@@ -160634,6 +160929,7 @@ export namespace Prisma {
 
   export type LeaveRequestCreateManyEmployeeInputEnvelope = {
     data: LeaveRequestCreateManyEmployeeInput | LeaveRequestCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type LeaveBalanceCreateWithoutEmployeeInput = {
@@ -160665,6 +160961,7 @@ export namespace Prisma {
 
   export type LeaveBalanceCreateManyEmployeeInputEnvelope = {
     data: LeaveBalanceCreateManyEmployeeInput | LeaveBalanceCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type ShiftCreateWithoutEmployeeInput = {
@@ -160702,6 +160999,7 @@ export namespace Prisma {
 
   export type ShiftCreateManyEmployeeInputEnvelope = {
     data: ShiftCreateManyEmployeeInput | ShiftCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type PayrollCreateWithoutEmployeeInput = {
@@ -160753,6 +161051,7 @@ export namespace Prisma {
 
   export type PayrollCreateManyEmployeeInputEnvelope = {
     data: PayrollCreateManyEmployeeInput | PayrollCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type PerformanceReviewCreateWithoutEmployeeInput = {
@@ -160788,6 +161087,7 @@ export namespace Prisma {
 
   export type PerformanceReviewCreateManyEmployeeInputEnvelope = {
     data: PerformanceReviewCreateManyEmployeeInput | PerformanceReviewCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type TrainingRecordCreateWithoutEmployeeInput = {
@@ -160823,6 +161123,7 @@ export namespace Prisma {
 
   export type TrainingRecordCreateManyEmployeeInputEnvelope = {
     data: TrainingRecordCreateManyEmployeeInput | TrainingRecordCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type AppointmentCreateWithoutDoctorInput = {
@@ -160866,6 +161167,7 @@ export namespace Prisma {
 
   export type AppointmentCreateManyDoctorInputEnvelope = {
     data: AppointmentCreateManyDoctorInput | AppointmentCreateManyDoctorInput[]
+    skipDuplicates?: boolean
   }
 
   export type MedicalRecordCreateWithoutDoctorInput = {
@@ -160909,6 +161211,7 @@ export namespace Prisma {
 
   export type MedicalRecordCreateManyDoctorInputEnvelope = {
     data: MedicalRecordCreateManyDoctorInput | MedicalRecordCreateManyDoctorInput[]
+    skipDuplicates?: boolean
   }
 
   export type PrescriptionCreateWithoutDoctorInput = {
@@ -160946,6 +161249,7 @@ export namespace Prisma {
 
   export type PrescriptionCreateManyDoctorInputEnvelope = {
     data: PrescriptionCreateManyDoctorInput | PrescriptionCreateManyDoctorInput[]
+    skipDuplicates?: boolean
   }
 
   export type CredentialCreateWithoutEmployeeInput = {
@@ -160971,6 +161275,7 @@ export namespace Prisma {
 
   export type CredentialCreateManyEmployeeInputEnvelope = {
     data: CredentialCreateManyEmployeeInput | CredentialCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type PrivilegeCreateWithoutEmployeeInput = {
@@ -160992,6 +161297,7 @@ export namespace Prisma {
 
   export type PrivilegeCreateManyEmployeeInputEnvelope = {
     data: PrivilegeCreateManyEmployeeInput | PrivilegeCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type EmployeeDocumentCreateWithoutEmployeeInput = {
@@ -161017,6 +161323,7 @@ export namespace Prisma {
 
   export type EmployeeDocumentCreateManyEmployeeInputEnvelope = {
     data: EmployeeDocumentCreateManyEmployeeInput | EmployeeDocumentCreateManyEmployeeInput[]
+    skipDuplicates?: boolean
   }
 
   export type UserUpsertWithoutEmployeeInput = {
@@ -163317,6 +163624,7 @@ export namespace Prisma {
 
   export type PatientVisitCreateManyPatientInputEnvelope = {
     data: PatientVisitCreateManyPatientInput | PatientVisitCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type AppointmentCreateWithoutPatientInput = {
@@ -163360,6 +163668,7 @@ export namespace Prisma {
 
   export type AppointmentCreateManyPatientInputEnvelope = {
     data: AppointmentCreateManyPatientInput | AppointmentCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type MedicalRecordCreateWithoutPatientInput = {
@@ -163403,6 +163712,7 @@ export namespace Prisma {
 
   export type MedicalRecordCreateManyPatientInputEnvelope = {
     data: MedicalRecordCreateManyPatientInput | MedicalRecordCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type PrescriptionCreateWithoutPatientInput = {
@@ -163440,6 +163750,7 @@ export namespace Prisma {
 
   export type PrescriptionCreateManyPatientInputEnvelope = {
     data: PrescriptionCreateManyPatientInput | PrescriptionCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type VitalCreateWithoutPatientInput = {
@@ -163479,6 +163790,7 @@ export namespace Prisma {
 
   export type VitalCreateManyPatientInputEnvelope = {
     data: VitalCreateManyPatientInput | VitalCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type AllergyCreateWithoutPatientInput = {
@@ -163506,6 +163818,7 @@ export namespace Prisma {
 
   export type AllergyCreateManyPatientInputEnvelope = {
     data: AllergyCreateManyPatientInput | AllergyCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type DiagnosisCreateWithoutPatientInput = {
@@ -163533,6 +163846,7 @@ export namespace Prisma {
 
   export type DiagnosisCreateManyPatientInputEnvelope = {
     data: DiagnosisCreateManyPatientInput | DiagnosisCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type ConsentCreateWithoutPatientInput = {
@@ -163566,6 +163880,7 @@ export namespace Prisma {
 
   export type ConsentCreateManyPatientInputEnvelope = {
     data: ConsentCreateManyPatientInput | ConsentCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientInsuranceCreateWithoutPatientInput = {
@@ -163601,6 +163916,7 @@ export namespace Prisma {
 
   export type PatientInsuranceCreateManyPatientInputEnvelope = {
     data: PatientInsuranceCreateManyPatientInput | PatientInsuranceCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type DocumentCreateWithoutPatientInput = {
@@ -163636,6 +163952,7 @@ export namespace Prisma {
 
   export type DocumentCreateManyPatientInputEnvelope = {
     data: DocumentCreateManyPatientInput | DocumentCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type AdmissionCreateWithoutPatientInput = {
@@ -163675,6 +163992,7 @@ export namespace Prisma {
 
   export type AdmissionCreateManyPatientInputEnvelope = {
     data: AdmissionCreateManyPatientInput | AdmissionCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type EmergencyCaseCreateWithoutPatientInput = {
@@ -163712,6 +164030,7 @@ export namespace Prisma {
 
   export type EmergencyCaseCreateManyPatientInputEnvelope = {
     data: EmergencyCaseCreateManyPatientInput | EmergencyCaseCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type SurgeryCreateWithoutPatientInput = {
@@ -163755,6 +164074,7 @@ export namespace Prisma {
 
   export type SurgeryCreateManyPatientInputEnvelope = {
     data: SurgeryCreateManyPatientInput | SurgeryCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type LabOrderCreateWithoutPatientInput = {
@@ -163792,6 +164112,7 @@ export namespace Prisma {
 
   export type LabOrderCreateManyPatientInputEnvelope = {
     data: LabOrderCreateManyPatientInput | LabOrderCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type RadiologyOrderCreateWithoutPatientInput = {
@@ -163827,6 +164148,7 @@ export namespace Prisma {
 
   export type RadiologyOrderCreateManyPatientInputEnvelope = {
     data: RadiologyOrderCreateManyPatientInput | RadiologyOrderCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type InvoiceCreateWithoutPatientInput = {
@@ -163870,6 +164192,7 @@ export namespace Prisma {
 
   export type InvoiceCreateManyPatientInputEnvelope = {
     data: InvoiceCreateManyPatientInput | InvoiceCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type PaymentCreateWithoutPatientInput = {
@@ -163905,6 +164228,7 @@ export namespace Prisma {
 
   export type PaymentCreateManyPatientInputEnvelope = {
     data: PaymentCreateManyPatientInput | PaymentCreateManyPatientInput[]
+    skipDuplicates?: boolean
   }
 
   export type BranchCreateWithoutPatientsInput = {
@@ -165703,6 +166027,7 @@ export namespace Prisma {
 
   export type PrescriptionCreateManyMedicalRecordInputEnvelope = {
     data: PrescriptionCreateManyMedicalRecordInput | PrescriptionCreateManyMedicalRecordInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientUpsertWithoutMedicalRecordsInput = {
@@ -166209,6 +166534,7 @@ export namespace Prisma {
 
   export type PrescriptionItemCreateManyPrescriptionInputEnvelope = {
     data: PrescriptionItemCreateManyPrescriptionInput | PrescriptionItemCreateManyPrescriptionInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientUpsertWithoutPrescriptionsInput = {
@@ -168062,6 +168388,7 @@ export namespace Prisma {
 
   export type BedCreateManyWardInputEnvelope = {
     data: BedCreateManyWardInput | BedCreateManyWardInput[]
+    skipDuplicates?: boolean
   }
 
   export type BedUpsertWithWhereUniqueWithoutWardInput = {
@@ -168157,6 +168484,7 @@ export namespace Prisma {
 
   export type AdmissionCreateManyBedInputEnvelope = {
     data: AdmissionCreateManyBedInput | AdmissionCreateManyBedInput[]
+    skipDuplicates?: boolean
   }
 
   export type WardUpsertWithoutBedsInput = {
@@ -168361,6 +168689,7 @@ export namespace Prisma {
 
   export type BedTransferCreateManyAdmissionInputEnvelope = {
     data: BedTransferCreateManyAdmissionInput | BedTransferCreateManyAdmissionInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientUpsertWithoutAdmissionsInput = {
@@ -168866,6 +169195,7 @@ export namespace Prisma {
 
   export type SurgeryCreateManyTheaterInputEnvelope = {
     data: SurgeryCreateManyTheaterInput | SurgeryCreateManyTheaterInput[]
+    skipDuplicates?: boolean
   }
 
   export type SurgeryUpsertWithWhereUniqueWithoutTheaterInput = {
@@ -169031,6 +169361,7 @@ export namespace Prisma {
 
   export type SurgeryTeamCreateManySurgeryInputEnvelope = {
     data: SurgeryTeamCreateManySurgeryInput | SurgeryTeamCreateManySurgeryInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientUpsertWithoutSurgeriesInput = {
@@ -169306,6 +169637,7 @@ export namespace Prisma {
 
   export type LabOrderItemCreateManyLabTestInputEnvelope = {
     data: LabOrderItemCreateManyLabTestInput | LabOrderItemCreateManyLabTestInput[]
+    skipDuplicates?: boolean
   }
 
   export type LabOrderItemUpsertWithWhereUniqueWithoutLabTestInput = {
@@ -169464,6 +169796,7 @@ export namespace Prisma {
 
   export type LabOrderItemCreateManyLabOrderInputEnvelope = {
     data: LabOrderItemCreateManyLabOrderInput | LabOrderItemCreateManyLabOrderInput[]
+    skipDuplicates?: boolean
   }
 
   export type SpecimenCreateWithoutLabOrderInput = {
@@ -169489,6 +169822,7 @@ export namespace Prisma {
 
   export type SpecimenCreateManyLabOrderInputEnvelope = {
     data: SpecimenCreateManyLabOrderInput | SpecimenCreateManyLabOrderInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientUpsertWithoutLabOrdersInput = {
@@ -169914,6 +170248,7 @@ export namespace Prisma {
 
   export type ImagingStudyCreateManyRadiologyOrderInputEnvelope = {
     data: ImagingStudyCreateManyRadiologyOrderInput | ImagingStudyCreateManyRadiologyOrderInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientUpsertWithoutRadiologyOrdersInput = {
@@ -170222,6 +170557,7 @@ export namespace Prisma {
 
   export type MedicineBatchCreateManyMedicineInputEnvelope = {
     data: MedicineBatchCreateManyMedicineInput | MedicineBatchCreateManyMedicineInput[]
+    skipDuplicates?: boolean
   }
 
   export type PrescriptionItemCreateWithoutMedicineInput = {
@@ -170257,6 +170593,7 @@ export namespace Prisma {
 
   export type PrescriptionItemCreateManyMedicineInputEnvelope = {
     data: PrescriptionItemCreateManyMedicineInput | PrescriptionItemCreateManyMedicineInput[]
+    skipDuplicates?: boolean
   }
 
   export type PurchaseOrderItemCreateWithoutMedicineInput = {
@@ -170280,6 +170617,7 @@ export namespace Prisma {
 
   export type PurchaseOrderItemCreateManyMedicineInputEnvelope = {
     data: PurchaseOrderItemCreateManyMedicineInput | PurchaseOrderItemCreateManyMedicineInput[]
+    skipDuplicates?: boolean
   }
 
   export type StockMovementCreateWithoutMedicineInput = {
@@ -170307,6 +170645,7 @@ export namespace Prisma {
 
   export type StockMovementCreateManyMedicineInputEnvelope = {
     data: StockMovementCreateManyMedicineInput | StockMovementCreateManyMedicineInput[]
+    skipDuplicates?: boolean
   }
 
   export type MedicineBatchUpsertWithWhereUniqueWithoutMedicineInput = {
@@ -170542,6 +170881,7 @@ export namespace Prisma {
 
   export type PurchaseOrderCreateManySupplierInputEnvelope = {
     data: PurchaseOrderCreateManySupplierInput | PurchaseOrderCreateManySupplierInput[]
+    skipDuplicates?: boolean
   }
 
   export type PurchaseOrderUpsertWithWhereUniqueWithoutSupplierInput = {
@@ -170625,6 +170965,7 @@ export namespace Prisma {
 
   export type PurchaseOrderItemCreateManyPurchaseOrderInputEnvelope = {
     data: PurchaseOrderItemCreateManyPurchaseOrderInput | PurchaseOrderItemCreateManyPurchaseOrderInput[]
+    skipDuplicates?: boolean
   }
 
   export type SupplierUpsertWithoutPurchaseOrdersInput = {
@@ -171072,6 +171413,7 @@ export namespace Prisma {
 
   export type InvoiceItemCreateManyInvoiceInputEnvelope = {
     data: InvoiceItemCreateManyInvoiceInput | InvoiceItemCreateManyInvoiceInput[]
+    skipDuplicates?: boolean
   }
 
   export type PaymentCreateWithoutInvoiceInput = {
@@ -171107,6 +171449,7 @@ export namespace Prisma {
 
   export type PaymentCreateManyInvoiceInputEnvelope = {
     data: PaymentCreateManyInvoiceInput | PaymentCreateManyInvoiceInput[]
+    skipDuplicates?: boolean
   }
 
   export type InsuranceClaimCreateWithoutInvoiceInput = {
@@ -171140,6 +171483,7 @@ export namespace Prisma {
 
   export type InsuranceClaimCreateManyInvoiceInputEnvelope = {
     data: InsuranceClaimCreateManyInvoiceInput | InsuranceClaimCreateManyInvoiceInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientUpsertWithoutInvoicesInput = {
@@ -171581,6 +171925,7 @@ export namespace Prisma {
 
   export type RefundCreateManyPaymentInputEnvelope = {
     data: RefundCreateManyPaymentInput | RefundCreateManyPaymentInput[]
+    skipDuplicates?: boolean
   }
 
   export type InvoiceUpsertWithoutPaymentsInput = {
@@ -171868,6 +172213,7 @@ export namespace Prisma {
 
   export type PatientInsuranceCreateManyProviderInputEnvelope = {
     data: PatientInsuranceCreateManyProviderInput | PatientInsuranceCreateManyProviderInput[]
+    skipDuplicates?: boolean
   }
 
   export type InsuranceClaimCreateWithoutProviderInput = {
@@ -171901,6 +172247,7 @@ export namespace Prisma {
 
   export type InsuranceClaimCreateManyProviderInputEnvelope = {
     data: InsuranceClaimCreateManyProviderInput | InsuranceClaimCreateManyProviderInput[]
+    skipDuplicates?: boolean
   }
 
   export type PayerContractCreateWithoutProviderInput = {
@@ -171928,6 +172275,7 @@ export namespace Prisma {
 
   export type PayerContractCreateManyProviderInputEnvelope = {
     data: PayerContractCreateManyProviderInput | PayerContractCreateManyProviderInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientInsuranceUpsertWithWhereUniqueWithoutProviderInput = {
@@ -173112,6 +173460,7 @@ export namespace Prisma {
 
   export type UserCreateManyBranchInputEnvelope = {
     data: UserCreateManyBranchInput | UserCreateManyBranchInput[]
+    skipDuplicates?: boolean
   }
 
   export type DepartmentCreateWithoutBranchInput = {
@@ -173151,6 +173500,7 @@ export namespace Prisma {
 
   export type DepartmentCreateManyBranchInputEnvelope = {
     data: DepartmentCreateManyBranchInput | DepartmentCreateManyBranchInput[]
+    skipDuplicates?: boolean
   }
 
   export type PatientCreateWithoutBranchInput = {
@@ -173260,6 +173610,7 @@ export namespace Prisma {
 
   export type PatientCreateManyBranchInputEnvelope = {
     data: PatientCreateManyBranchInput | PatientCreateManyBranchInput[]
+    skipDuplicates?: boolean
   }
 
   export type UserUpsertWithWhereUniqueWithoutBranchInput = {
