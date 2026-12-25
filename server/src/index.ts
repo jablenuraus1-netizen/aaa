@@ -5,12 +5,12 @@ import { app } from './app';
 import { initSocket } from './services/socket.service';
 import { startCronJobs } from './services/cron.service';
 
-const rawPort = Number(process.env.PORT ?? 3000);
+const rawPort = Number(process.env.PORT ?? 3001);
 const nginxPort = Number(process.env.NGINX_PORT ?? 0);
 const port =
   Number.isFinite(rawPort) && rawPort > 0 && rawPort !== nginxPort
     ? rawPort
-    : Number(process.env.DEFAULT_APP_PORT ?? 3000);
+    : Number(process.env.DEFAULT_APP_PORT ?? 3001);
 const host = '0.0.0.0';
 const server = http.createServer(app);
 initSocket(server);
