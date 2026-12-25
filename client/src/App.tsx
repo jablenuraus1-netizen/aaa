@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { useAuthStore } from './store/auth.store';
 import { apiFetch } from './lib/api';
@@ -130,6 +130,7 @@ function RoleLandingRoute() {
 export default function App() {
   const [mapsQuotaExceeded, setMapsQuotaExceeded] = useState(false);
   const [sessionReady, setSessionReady] = useState(false);
+  const markSessionReady = useCallback(() => setSessionReady(true), []);
 
   useEffect(() => {
     const onQuota = () => setMapsQuotaExceeded(true);
@@ -155,7 +156,7 @@ export default function App() {
           </span>
         </div>
       )}
-      <SessionBootstrapper onReady={() => setSessionReady(true)} />
+      <SessionBootstrapper onReady={markSessionReady} />
       <HashRouter>
         <Routes>
           <Route path="/login" element={<LoginPage />} />
