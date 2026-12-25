@@ -8,13 +8,14 @@ const __filename = fileURLToPath(import.meta.url);
 const rootDir = path.resolve(path.dirname(__filename), '../..');
 dotenv.config({ path: path.join(rootDir, '.env') });
 
-if (!process.env.DATABASE_URL || !/^postgres(?:ql)?:\/\//i.test(process.env.DATABASE_URL)) {
-  throw new Error('DATABASE_URL must point to PostgreSQL before seeding.');
+if (!process.env.DIRECT_URL || !/^postgres(?:ql)?:\/\//i.test(process.env.DIRECT_URL)) {
+  throw new Error('DIRECT_URL must point to PostgreSQL before seeding.');
 }
+process.env.DATABASE_URL = process.env.DIRECT_URL;
 
 const require = createRequire(import.meta.url);
 const { PrismaClient } = require(path.join(rootDir, 'server', 'generated', 'prisma'));
-const prisma = new PrismaClient();
+const prisma = new PrismaClient({ datasources: { db: { url: process.env.DIRECT_URL } } });
 
 try {
   const tables = await prisma.$queryRawUnsafe(
