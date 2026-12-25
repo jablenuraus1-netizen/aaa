@@ -245,7 +245,11 @@ async function main() {
             const type = tableTypes.get(column);
             if (!type) throw new Error(`Column not found in PostgreSQL schema: ${table}.${column}`);
             params.push(convertValue(rowValues[i], type, table, column));
-            tuple.push(`$${params.length}`);
+            let placeholder = `${params.length}`;
+            if (type === 'timestamp without time zone') placeholder += '::timestamp';
+            else if (type === 'timestamp with time zone') placeholder += '::timestamptz';
+            else if (type === 'boolean') placeholder += '::boolean';
+            tuple.push(placeholder);
           }
           placeholders.push(`(${tuple.join(', ')})`);
         }
