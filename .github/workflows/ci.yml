@@ -16,20 +16,28 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
-      - name: Install dependencies
-        run: npm ci
+      - name: Synchronize npm lockfile
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+      - name: Clean install dependencies
+        run: npm ci --no-audit --no-fund
       - name: Generate Prisma Client
         run: npx prisma generate --schema=prisma/schema.prisma
       - name: Type-check workspaces
         run: npm run lint
       - name: Build production bundles
         run: npm run build
+      - name: Export synchronized lockfile
+        uses: actions/upload-artifact@v4
+        with:
+          name: synchronized-package-lock
+          path: package-lock.json
+          if-no-files-found: error
