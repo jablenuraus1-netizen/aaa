@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import { SidebarRail } from './SidebarRail';
 import { TopBar } from './TopBar';
 import { MobileDock } from './MobileDock';
+import { ClinicalQuickBar } from './ClinicalQuickBar';
 
 export function AppLayout() {
   const location = useLocation();
@@ -26,6 +27,7 @@ export function AppLayout() {
           className="flex-1 overflow-y-auto overflow-x-hidden hms-scroll px-4 md:px-6 pt-2 pb-24 md:pb-8"
         >
           <div className="mx-auto w-full max-w-[1600px] min-w-0">
+            <ClinicalQuickBar />
             <Outlet />
           </div>
         </main>

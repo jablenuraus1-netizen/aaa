@@ -455,6 +455,46 @@ export function DashboardPage() {
         </div>
       </Card>
 
+      {/* Friendly Quick Action Hub */}
+      <Card className="p-4 sm:p-5 bg-gradient-to-r from-[#7FD1C3]/15 via-[#CFE5F8]/20 to-[#FBEBB5]/20 border-[#7FD1C3]/30">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <h2 className="text-sm font-bold text-[#232A3F] dark:text-[#EEF0F6]">Quick Hospital Actions</h2>
+            <p className="text-xs text-[#232A3F]/70 dark:text-[#EEF0F6]/70">Frequently used clinical and administrative workflows</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => navigate('/patients')}
+              className="rounded-full bg-white dark:bg-[#1D2334] border border-[#232A3F]/12 dark:border-[#EEF0F6]/15 px-3.5 py-1.5 text-xs font-semibold hover:border-[#7FD1C3] transition shadow-sm"
+            >
+              + Register Patient
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate('/appointments')}
+              className="rounded-full bg-white dark:bg-[#1D2334] border border-[#232A3F]/12 dark:border-[#EEF0F6]/15 px-3.5 py-1.5 text-xs font-semibold hover:border-[#7FD1C3] transition shadow-sm"
+            >
+              📅 Book Appointment
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate('/emergency')}
+              className="rounded-full bg-white dark:bg-[#1D2334] border border-[#232A3F]/12 dark:border-[#EEF0F6]/15 px-3.5 py-1.5 text-xs font-semibold hover:border-[#7FD1C3] transition shadow-sm"
+            >
+              🚨 Emergency Triage
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate('/wards')}
+              className="rounded-full bg-white dark:bg-[#1D2334] border border-[#232A3F]/12 dark:border-[#EEF0F6]/15 px-3.5 py-1.5 text-xs font-semibold hover:border-[#7FD1C3] transition shadow-sm"
+            >
+              🛏️ Bed & Wards
+            </button>
+          </div>
+        </div>
+      </Card>
+
       {/* Eight Clickable Pastel KPI Tiles (2 rows of 4) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
         {kpiTiles.map((tile) => (

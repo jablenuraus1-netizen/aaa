@@ -33,19 +33,19 @@ export interface NavItem {
 export const NAV_GROUPS: NavGroupMeta[] = [
   {
     id: 'overview',
-    label: 'Core Overview',
+    label: 'Command Dashboard',
     description: 'Daily hospital operations, KPIs, and real-time executive summary.',
     icon: 'LayoutDashboard',
   },
   {
     id: 'clinical',
-    label: 'Front Desk & Core Clinical',
+    label: 'Front Desk & Clinical',
     description: 'Outpatient queues, patient directory, medical records, prescriptions, vitals, and doctors.',
     icon: 'Stethoscope',
   },
   {
     id: 'inpatient',
-    label: 'Inpatient & Emergency Ops',
+    label: 'Inpatient & Emergency',
     description: 'Admissions, ward bed allocation, OT schedules, ICU monitoring, and ambulances.',
     icon: 'BedDouble',
   },
@@ -63,7 +63,7 @@ export const NAV_GROUPS: NavGroupMeta[] = [
   },
   {
     id: 'portals',
-    label: 'Role-Based Portals',
+    label: 'Role Portals',
     description: 'Dedicated clinical and front-desk workspaces tailored by staff or patient role.',
     icon: 'Compass',
   },
@@ -75,19 +75,19 @@ export const NAV_GROUPS: NavGroupMeta[] = [
   },
   {
     id: 'specialty',
-    label: 'Specialty & Clinical Support',
+    label: 'Specialty Clinical',
     description: 'Specialized clinics, therapy, blood bank, and paramedical services.',
     icon: 'HeartPulse',
   },
   {
     id: 'admin',
-    label: 'Reports, Admin & Security',
+    label: 'Reports & Admin',
     description: 'Executive analytics, audit logs, role-based access control, and security.',
     icon: 'ShieldCheck',
   },
   {
     id: 'more',
-    label: 'Operations, Governance & Enterprise',
+    label: 'Operations & Enterprise',
     description: 'Multi-branch policies, compliance, quality governance, and enterprise controls.',
     icon: 'LayoutGrid',
     isMore: true,
@@ -97,7 +97,7 @@ export const NAV_GROUPS: NavGroupMeta[] = [
 export const NAV_ITEMS: NavItem[] = [
   // 1. Core Overview
   {
-    label: 'Core Overview',
+    label: 'Command Dashboard',
     description: 'Daily hospital operations, KPIs, and real-time executive summary.',
     to: '/',
     groupId: 'overview',

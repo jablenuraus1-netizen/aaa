@@ -231,7 +231,7 @@ export function SidebarRail() {
       <aside
         aria-label="Primary navigation"
         className={`${
-          collapsed ? 'w-[80px]' : 'w-[264px]'
+          collapsed ? 'w-[80px]' : 'w-[276px]'
         } h-full rounded-[24px] bg-[#FFFFFF] dark:bg-[#1D2334] text-[#232A3F] dark:text-[#EEF0F6] border border-[#232A3F]/8 dark:border-[#EEF0F6]/10 shadow-[0_10px_35px_rgba(35,42,63,0.07)] dark:shadow-2xl flex flex-col overflow-hidden transition-[width] duration-200 ease-out`}
       >
         {/* Top Brand Header + Quick Filter / Search Trigger */}
@@ -371,52 +371,56 @@ export function SidebarRail() {
 
             return (
               <div key={group.id} className="w-full">
-                {/* Group Accordion Header Pill */}
+                {/* Group Accordion Header */}
                 <button
                   type="button"
                   onClick={() => handleGroupClick(group.id)}
                   aria-expanded={isExpanded}
                   title={group.description}
-                  className={`w-full flex items-center justify-between gap-2 rounded-full px-3.5 py-2.5 text-left transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7FD1C3] ${
-                    isPillHighlighted
-                      ? 'bg-[#232A3F] text-[#FFFFFF] dark:bg-[#7FD1C3] dark:text-[#232A3F] shadow-sm'
+                  className={`w-full flex items-center justify-between gap-2 rounded-2xl px-3 py-2 text-left transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7FD1C3] ${
+                    isExpanded
+                      ? 'bg-slate-100/90 dark:bg-[#141824]/90 text-[#232A3F] dark:text-[#EEF0F6] border border-slate-200/90 dark:border-slate-800 font-semibold shadow-xs'
                       : isActiveGroup
                         ? 'bg-[#F6F3EC] dark:bg-[#141824] text-[#232A3F] dark:text-[#EEF0F6]'
-                        : 'text-[#232A3F]/80 dark:text-[#EEF0F6]/80 hover:bg-[#F6F3EC]/85 dark:hover:bg-[#141824]/70'
+                        : 'text-[#232A3F]/80 dark:text-[#EEF0F6]/80 hover:bg-[#F6F3EC]/80 dark:hover:bg-[#141824]/60'
                   }`}
                 >
                   <span className="flex items-center gap-2.5 min-w-0">
-                    <GroupIcon className="h-5 w-5 shrink-0" />
+                    <span
+                      className={`h-7 w-7 rounded-xl flex items-center justify-center shrink-0 transition-colors ${
+                        isExpanded || isActiveGroup
+                          ? 'bg-[#7FD1C3] text-[#232A3F]'
+                          : 'bg-[#F6F3EC] dark:bg-[#141824] text-[#232A3F]/70 dark:text-[#EEF0F6]/70'
+                      }`}
+                    >
+                      <GroupIcon className="h-4 w-4" />
+                    </span>
                     <span className="text-[13px] font-semibold truncate">{group.label}</span>
                   </span>
 
                   <span className="flex items-center gap-1.5 shrink-0">
-                    {group.id === 'overview' ? (
-                      <span className="h-2 w-2 rounded-full bg-emerald-500 shrink-0" />
-                    ) : (
-                      <span
-                        className={`min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-semibold tabular-nums flex items-center justify-center ${
-                          isPillHighlighted
-                            ? 'bg-white/15 text-white dark:bg-[#232A3F]/15 dark:text-[#232A3F]'
-                            : 'bg-[#232A3F]/8 dark:bg-[#EEF0F6]/10 text-[#232A3F]/75 dark:text-[#EEF0F6]/75'
-                        }`}
-                      >
-                        {rawItems.length}
-                      </span>
-                    )}
+                    <span
+                      className={`min-w-[20px] h-5 px-1.5 rounded-full text-[11px] font-bold tabular-nums flex items-center justify-center ${
+                        isExpanded
+                          ? 'bg-[#7FD1C3]/30 text-[#232A3F] dark:text-[#7FD1C3]'
+                          : 'bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-400'
+                      }`}
+                    >
+                      {rawItems.length}
+                    </span>
                     {isExpanded ? (
-                      <ChevronUp className="h-4 w-4 opacity-80" />
+                      <ChevronUp className="h-4 w-4 opacity-70" />
                     ) : (
-                      <ChevronDown className="h-4 w-4 opacity-60" />
+                      <ChevronDown className="h-4 w-4 opacity-50" />
                     )}
                   </span>
                 </button>
 
-                {/* Nested Vertical-Line Tree */}
+                {/* Nested Modern Sub-items List */}
                 {isExpanded && (
-                  <div className="mt-1.5 mb-2 pl-2">
+                  <div className="mt-1 mb-2 ml-2 pl-2 space-y-1 border-l-2 border-[#7FD1C3]/35 dark:border-[#7FD1C3]/25">
                     {rawItems.length > 8 && (
-                      <div className="mb-2 pl-2 pr-1">
+                      <div className="mb-2 pr-1">
                         <div className="relative">
                           <Search className="h-3.5 w-3.5 text-[#232A3F]/45 dark:text-[#EEF0F6]/45 absolute left-2.5 top-2" />
                           <input
@@ -430,45 +434,49 @@ export function SidebarRail() {
                       </div>
                     )}
 
-                    <div className="relative ml-4 pl-5 space-y-0.5">
-                      <span
-                        aria-hidden="true"
-                        className="absolute left-0 top-2 bottom-2 w-px bg-[#232A3F]/15 dark:bg-[#EEF0F6]/15"
-                      />
-
+                    <div className="space-y-1">
                       {filteredItems.length === 0 ? (
                         <p className="py-2 text-xs text-[#232A3F]/50 dark:text-[#EEF0F6]/50">
                           No matching modules.
                         </p>
                       ) : subGrouped ? (
                         subGrouped.map(([subTitle, subItems]) => (
-                          <div key={subTitle} className="pt-2 first:pt-0.5 space-y-0.5">
-                            <p className="text-[10px] font-bold uppercase tracking-wider text-[#232A3F]/45 dark:text-[#EEF0F6]/45 pb-0.5">
+                          <div key={subTitle} className="pt-2 first:pt-0.5 space-y-1">
+                            <p className="text-[10px] font-bold uppercase tracking-wider text-[#232A3F]/45 dark:text-[#EEF0F6]/45 pb-0.5 pl-1">
                               {subTitle}
                             </p>
                             {subItems.map((item) => {
                               const isCurrent = isNavItemActive(item.to, location.pathname, location.search);
                               const isPin = pinned.includes(item.to);
+                              const ItemIcon = getNavIcon(item.icon);
                               return (
-                                <div key={item.to} className="group relative flex items-center justify-between gap-1">
-                                  {isCurrent && (
-                                    <span
-                                      aria-hidden="true"
-                                      className="absolute -left-[24.5px] top-1/2 -translate-y-1/2 h-2.5 w-2.5 rounded-full bg-[#232A3F] dark:bg-[#7FD1C3] ring-4 ring-[#FFFFFF] dark:ring-[#1D2334]"
-                                    />
-                                  )}
+                                <div
+                                  key={item.to}
+                                  className={`group relative flex items-center justify-between rounded-xl transition-all duration-150 ${
+                                    isCurrent
+                                      ? 'bg-[#7FD1C3] text-[#232A3F] shadow-xs'
+                                      : 'text-[#232A3F]/85 dark:text-[#EEF0F6]/85 hover:bg-[#F6F3EC] dark:hover:bg-[#141824] hover:text-[#232A3F] dark:hover:text-[#EEF0F6]'
+                                  }`}
+                                >
                                   <button
                                     ref={isCurrent ? activeItemRef : undefined}
                                     type="button"
                                     onClick={() => selectRoute(item.to)}
                                     title={item.description}
-                                    className={`flex-1 min-w-0 py-1.5 text-left text-[13px] truncate transition-colors focus:outline-none focus-visible:text-[#232A3F] ${
-                                      isCurrent
-                                        ? 'font-bold text-[#232A3F] dark:text-[#EEF0F6]'
-                                        : 'font-medium text-[#232A3F]/60 dark:text-[#EEF0F6]/60 hover:text-[#232A3F] dark:hover:text-[#EEF0F6]'
-                                    }`}
+                                    className="flex-1 min-w-0 flex items-center gap-2.5 py-2 pl-2 pr-1 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7FD1C3] rounded-xl"
                                   >
-                                    {item.label}
+                                    <span
+                                      className={`h-6 w-6 rounded-lg flex items-center justify-center shrink-0 transition-colors ${
+                                        isCurrent
+                                          ? 'bg-[#232A3F] text-[#7FD1C3]'
+                                          : 'bg-[#232A3F]/6 dark:bg-[#EEF0F6]/10 text-[#232A3F]/70 dark:text-[#EEF0F6]/70 group-hover:text-[#232A3F] dark:group-hover:text-[#EEF0F6]'
+                                      }`}
+                                    >
+                                      <ItemIcon className="h-3.5 w-3.5" />
+                                    </span>
+                                    <span className={`text-[13px] truncate ${isCurrent ? 'font-bold' : 'font-medium'}`}>
+                                      {item.label}
+                                    </span>
                                   </button>
                                   <button
                                     type="button"
@@ -478,13 +486,13 @@ export function SidebarRail() {
                                     }}
                                     title={isPin ? 'Unpin favorite' : 'Pin favorite'}
                                     aria-label={isPin ? `Unpin ${item.label}` : `Pin ${item.label}`}
-                                    className={`h-6 w-6 rounded-full flex items-center justify-center shrink-0 transition-opacity ${
+                                    className={`h-6 w-6 mr-1.5 rounded-lg flex items-center justify-center shrink-0 transition-opacity ${
                                       isPin
                                         ? 'opacity-100 text-amber-500'
                                         : 'opacity-0 group-hover:opacity-100 text-[#232A3F]/35 dark:text-[#EEF0F6]/35 hover:text-[#232A3F] dark:hover:text-[#EEF0F6]'
                                     }`}
                                   >
-                                    <Star className={`h-3 w-3 ${isPin ? 'fill-current' : ''}`} />
+                                    <Star className={`h-3.5 w-3.5 ${isPin ? 'fill-current' : ''}`} />
                                   </button>
                                 </div>
                               );
@@ -495,26 +503,35 @@ export function SidebarRail() {
                         filteredItems.map((item) => {
                           const isCurrent = isNavItemActive(item.to, location.pathname, location.search);
                           const isPin = pinned.includes(item.to);
+                          const ItemIcon = getNavIcon(item.icon);
                           return (
-                            <div key={item.to} className="group relative flex items-center justify-between gap-1">
-                              {isCurrent && (
-                                <span
-                                  aria-hidden="true"
-                                  className="absolute -left-[24.5px] top-1/2 -translate-y-1/2 h-2.5 w-2.5 rounded-full bg-[#232A3F] dark:bg-[#7FD1C3] ring-4 ring-[#FFFFFF] dark:ring-[#1D2334]"
-                                />
-                              )}
+                            <div
+                              key={item.to}
+                              className={`group relative flex items-center justify-between rounded-xl transition-all duration-150 ${
+                                isCurrent
+                                  ? 'bg-[#7FD1C3] text-[#232A3F] shadow-xs'
+                                  : 'text-[#232A3F]/85 dark:text-[#EEF0F6]/85 hover:bg-[#F6F3EC] dark:hover:bg-[#141824] hover:text-[#232A3F] dark:hover:text-[#EEF0F6]'
+                              }`}
+                            >
                               <button
                                 ref={isCurrent ? activeItemRef : undefined}
                                 type="button"
                                 onClick={() => selectRoute(item.to)}
                                 title={item.description}
-                                className={`flex-1 min-w-0 py-1.5 text-left text-[13px] truncate transition-colors focus:outline-none focus-visible:text-[#232A3F] ${
-                                  isCurrent
-                                    ? 'font-bold text-[#232A3F] dark:text-[#EEF0F6]'
-                                    : 'font-medium text-[#232A3F]/60 dark:text-[#EEF0F6]/60 hover:text-[#232A3F] dark:hover:text-[#EEF0F6]'
-                                }`}
+                                className="flex-1 min-w-0 flex items-center gap-2.5 py-2 pl-2 pr-1 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7FD1C3] rounded-xl"
                               >
-                                {item.label}
+                                <span
+                                  className={`h-6 w-6 rounded-lg flex items-center justify-center shrink-0 transition-colors ${
+                                    isCurrent
+                                      ? 'bg-[#232A3F] text-[#7FD1C3]'
+                                      : 'bg-[#232A3F]/6 dark:bg-[#EEF0F6]/10 text-[#232A3F]/70 dark:text-[#EEF0F6]/70 group-hover:text-[#232A3F] dark:group-hover:text-[#EEF0F6]'
+                                  }`}
+                                >
+                                  <ItemIcon className="h-3.5 w-3.5" />
+                                </span>
+                                <span className={`text-[13px] truncate ${isCurrent ? 'font-bold' : 'font-medium'}`}>
+                                  {item.label}
+                                </span>
                               </button>
                               <button
                                 type="button"
@@ -524,13 +541,13 @@ export function SidebarRail() {
                                 }}
                                 title={isPin ? 'Unpin favorite' : 'Pin favorite'}
                                 aria-label={isPin ? `Unpin ${item.label}` : `Pin ${item.label}`}
-                                className={`h-6 w-6 rounded-full flex items-center justify-center shrink-0 transition-opacity ${
+                                className={`h-6 w-6 mr-1.5 rounded-lg flex items-center justify-center shrink-0 transition-opacity ${
                                   isPin
                                     ? 'opacity-100 text-amber-500'
                                     : 'opacity-0 group-hover:opacity-100 text-[#232A3F]/35 dark:text-[#EEF0F6]/35 hover:text-[#232A3F] dark:hover:text-[#EEF0F6]'
                                 }`}
                               >
-                                <Star className={`h-3 w-3 ${isPin ? 'fill-current' : ''}`} />
+                                <Star className={`h-3.5 w-3.5 ${isPin ? 'fill-current' : ''}`} />
                               </button>
                             </div>
                           );
