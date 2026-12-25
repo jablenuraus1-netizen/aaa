@@ -10,7 +10,7 @@
   "scripts": {
     "prisma:generate": "npx prisma generate --schema=prisma/schema.prisma",
     "prisma:migrate": "npx prisma db push --schema=prisma/schema.prisma",
-    "prisma:seed": "tsx prisma/seed.ts && tsx prisma/seed-phase2.ts && tsx prisma/seed-phase3.ts && tsx prisma/seed-phase4.ts && tsx prisma/seed-phase5.ts && tsx prisma/seed-missing.ts && tsx prisma/seed-doctor-fees.ts && tsx prisma/seed-guardians.ts && tsx prisma/seed-compliance.ts && tsx prisma/seed-engagement.ts && tsx prisma/seed-governance.ts && tsx prisma/seed-interop.ts && tsx prisma/seed-support-ops.ts && tsx prisma/seed-system.ts && tsx prisma/seed-tech-platform.ts && tsx prisma/seed-demo-extra.ts",
+    "prisma:seed": "node server/scripts/seed-db.mjs",
     "prisma:setup": "node server/scripts/setup-db.mjs",
     "dev:server": "npm --workspace=server run dev",
     "dev:client": "npm --workspace=client run dev",
