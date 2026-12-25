@@ -60,7 +60,7 @@ function parseValues(source) {
 }
 
 function parseInsert(line) {
-  const match = line.match(/^INSERT INTO "((?:[^"]|"")*)" \((.*?)\) VALUES \((.*)\);$/);
+  const match = line.match(/^INSERT INTO "((?:[^"]|"")*)" \\(([\\s\\S]*?)\\) VALUES \\(([\\s\\S]*)\\);$/);
   if (!match) throw new Error(`Unsupported INSERT statement: ${line.slice(0, 160)}`);
   const table = match[1].replace(/""/g, '"');
   const columns = [...match[2].matchAll(/"((?:[^"]|"")*)"/g)].map((m) => m[1].replace(/""/g, '"'));
