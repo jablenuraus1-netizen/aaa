@@ -110,11 +110,31 @@ async function main() {
   const expected = loadManifest();
   const sourceRows = new Map([...expected.keys()].map((table) => [table, []]));
 
-  for (const line of fs.readFileSync(dataPath, 'utf8').split(/\r?\n/)) {
-    if (!line.startsWith('INSERT INTO ')) continue;
-    const insert = parseInsert(line);
+  const sqlExport = fs.readFileSync(dataPath, 'utf8');
+  let scanOffset = 0;
+  while (true) {
+    const start = sqlExport.indexOf('INSERT INTO ', scanOffset);
+    if (start < 0) break;
+    let end = start;
+    let inString = false;
+    while (end < sqlExport.length) {
+      const char = sqlExport[end];
+      if (char === "'") {
+        if (inString && sqlExport[end + 1] === "'") {
+          end += 2;
+          continue;
+        }
+        inString = !inString;
+      } else if (char === ';' && !inString) {
+        break;
+      }
+      end++;
+    }
+    if (end >= sqlExport.length) throw new Error('Unterminated INSERT statement in database-data.sql');
+    const insert = parseInsert(sqlExport.slice(start, end + 1));
     if (!sourceRows.has(insert.table)) throw new Error(`Table not present in manifest: ${insert.table}`);
     sourceRows.get(insert.table).push(insert);
+    scanOffset = end + 1;
   }
 
   for (const [table, rows] of sourceRows) {
