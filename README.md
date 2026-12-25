@@ -4,7 +4,7 @@ Full-stack Hospital Management System built with React, TypeScript, Express, and
 
 ## Application inventory
 - Modules: 86 (Phase 5)
-- Prisma models: 119
+- Prisma models: 120
 - Existing demo database export: 120 tables and 2,572 records
 - Frontend: 36 pages (32 interactive CRUD/workflow pages, 4 read-only views)
 
