@@ -32,19 +32,10 @@ console.log('[setup-db] Applying non-destructive Prisma schema changes...');
 run(['db', 'push', '--schema', schemaPath]);
 
 if (process.env.SEED_DEMO_DATA === 'true') {
-  console.log('[setup-db] SEED_DEMO_DATA=true; running demo seed scripts...');
-  const seedScripts = [
-    'seed.ts', 'seed-phase2.ts', 'seed-phase3.ts', 'seed-phase4.ts',
-    'seed-phase5.ts', 'seed-missing.ts', 'seed-doctor-fees.ts',
-    'seed-guardians.ts', 'seed-compliance.ts', 'seed-engagement.ts',
-    'seed-governance.ts', 'seed-interop.ts', 'seed-support-ops.ts',
-    'seed-system.ts', 'seed-tech-platform.ts', 'seed-demo-extra.ts',
-  ];
-  for (const script of seedScripts) {
-    execFileSync(process.execPath, [path.join(rootDir, 'node_modules', 'tsx', 'dist', 'cli.mjs'), path.join(rootDir, 'prisma', script)], {
-      cwd: rootDir,
-      env: process.env,
-      stdio: 'inherit',
-    });
-  }
+  console.log('[setup-db] SEED_DEMO_DATA=true; verifying empty database before seeding...');
+  execFileSync(process.execPath, [path.join(rootDir, 'server', 'scripts', 'seed-db.mjs')], {
+    cwd: rootDir,
+    env: process.env,
+    stdio: 'inherit',
+  });
 }
