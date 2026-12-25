@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { useAuthStore } from './store/auth.store';
 import { apiFetch } from './lib/api';
@@ -49,16 +49,16 @@ import { EnterprisePage } from './pages/enterprise/EnterprisePage';
 import { usePermission } from './hooks/usePermission';
 import { useLanguage } from './i18n/LanguageContext';
 
-// Direct workspace access: hydrate the real server-side Super User profile once without blocking initial render
-function SessionBootstrapper() {
+function SessionBootstrapper({ onReady }: { onReady: () => void }) {
   const setSession = useAuthStore((s) => s.setSession);
-  const accessToken = useAuthStore((s) => s.accessToken);
-  const refreshToken = useAuthStore((s) => s.refreshToken);
+  const logout = useAuthStore((s) => s.logout);
+
   useEffect(() => {
     let active = true;
     apiFetch<any>('/auth/me')
       .then((u) => {
         if (!active || !u?.id) return;
+        const current = useAuthStore.getState();
         const userObj = {
           id: u.id,
           email: u.email,
@@ -67,24 +67,41 @@ function SessionBootstrapper() {
           phone: u.phone ?? null,
           avatarUrl: u.avatarUrl ?? null,
           twoFactorEnabled: Boolean(u.twoFactorEnabled),
-          roles: Array.isArray(u.roles) && u.roles.length > 0 ? u.roles : ['SUPER_ADMIN'],
+          roles: Array.isArray(u.roles) ? u.roles : [],
           employeeId: u.employee?.id ?? null,
         };
-        if (accessToken && refreshToken) {
-          setSession(userObj, accessToken, refreshToken);
+        if (current.accessToken && current.refreshToken) {
+          setSession(userObj, current.accessToken, current.refreshToken);
         } else {
           useAuthStore.setState({ user: userObj });
         }
       })
       .catch(() => {
-        // Keep DEFAULT_SUPER_USER active in store
+        if (active) logout();
+      })
+      .finally(() => {
+        if (active) onReady();
       });
+
     return () => {
       active = false;
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }, [logout, onReady]);
+
   return null;
+}
+
+function AuthenticatedLayout({ ready }: { ready: boolean }) {
+  const user = useAuthStore((s) => s.user);
+  if (!ready) {
+    return (
+      <div className="min-h-screen flex items-center justify-center text-sm text-slate-500">
+        Verifying session…
+      </div>
+    );
+  }
+  if (!user) return <Navigate to="/login" replace />;
+  return <AppLayout />;
 }
 
 function RolePortalGuard({ roles, children }: { roles: string[]; children: React.ReactNode }) {
@@ -112,6 +129,8 @@ function RoleLandingRoute() {
 
 export default function App() {
   const [mapsQuotaExceeded, setMapsQuotaExceeded] = useState(false);
+  const [sessionReady, setSessionReady] = useState(false);
+  const markSessionReady = useCallback(() => setSessionReady(true), []);
 
   useEffect(() => {
     const onQuota = () => setMapsQuotaExceeded(true);
@@ -137,12 +156,12 @@ export default function App() {
           </span>
         </div>
       )}
-      <SessionBootstrapper />
+      <SessionBootstrapper onReady={markSessionReady} />
       <HashRouter>
         <Routes>
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
-          <Route element={<AppLayout />}>
+          <Route element={<AuthenticatedLayout ready={sessionReady} />}>
             <Route path="/" element={<RoleLandingRoute />} />
             <Route path="/dashboard" element={<OperationsOverviewPage />} />
             <Route path="/profile" element={<ProfilePage />} />

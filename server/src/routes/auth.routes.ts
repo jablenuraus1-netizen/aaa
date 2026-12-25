@@ -78,10 +78,19 @@ router.post('/refresh', async (req, res) => {
   try {
     const payload = verifyRefreshToken(refreshToken);
     const user = await prisma.user.findUnique({ where: { id: payload.userId } });
-    if (!user?.refreshTokenHash) return fail(res, 'Session expired', 401);
+    if (!user || !user.isActive || user.deletedAt || !user.refreshTokenHash) {
+      return fail(res, 'Session expired', 401);
+    }
     const okHash = await bcrypt.compare(refreshToken, user.refreshTokenHash);
     if (!okHash) return fail(res, 'Invalid refresh token', 401);
-    return ok(res, { accessToken: signAccessToken({ userId: payload.userId, email: payload.email, roles: payload.roles }) });
+    const currentRoles = await prisma.userRole.findMany({
+      where: { userId: user.id },
+      include: { role: true },
+    });
+    const roles = currentRoles.map((userRole) => userRole.role.name);
+    return ok(res, {
+      accessToken: signAccessToken({ userId: user.id, email: user.email, roles }),
+    });
   } catch {
     return fail(res, 'Invalid refresh token', 401);
   }
