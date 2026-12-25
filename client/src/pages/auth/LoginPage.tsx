@@ -23,7 +23,6 @@ export function LoginPage() {
   const [loading, setLoading] = useState(false);
   const { register, handleSubmit, formState: { errors } } = useForm<FormData>({
     resolver: zodResolver(schema),
-    defaultValues: { email: 'super_admin@hospital.com', password: 'Admin@123' },
   });
 
   const onSubmit = async (values: FormData) => {
