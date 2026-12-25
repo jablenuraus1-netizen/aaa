@@ -1,0 +1,40 @@
+{
+  "name": "hospital-hms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enterprise Hospital Management System (86 Modules)",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "prisma:generate": "npx prisma generate --schema=prisma/schema.prisma",
+    "prisma:migrate": "DATABASE_URL=\"file:./dev.db\" npx prisma db push --schema=prisma/schema.prisma",
+    "prisma:seed": "DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-phase2.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-phase3.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-phase4.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-phase5.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-missing.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-doctor-fees.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-guardians.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-compliance.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-engagement.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-governance.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-interop.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-support-ops.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-system.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-tech-platform.ts && DATABASE_URL=\"file:./dev.db\" npx tsx prisma/seed-demo-extra.ts",
+    "prisma:setup": "node server/scripts/setup-db.mjs",
+    "dev:server": "npm --workspace=server run dev",
+    "dev:client": "npm --workspace=client run dev",
+    "dev": "node server/scripts/setup-db.mjs && node -e \"if(!require('fs').existsSync('client/dist/index.html'))require('child_process').execSync('npm --workspace=client run build',{stdio:'inherit'})\" && npx tsx server/src/index.ts",
+    "build": "npm run prisma:generate && npm --workspace=server run build && npm --workspace=client run build",
+    "start": "node server/scripts/setup-db.mjs && node server/dist/index.js",
+    "lint": "npm --workspace=server run lint && npm --workspace=client run lint"
+  },
+  "devDependencies": {
+    "@firebase/eslint-plugin-security-rules": "^0.0.2",
+    "eslint": "^10.17.0",
+    "prisma": "^5.22.0",
+    "tsx": "^4.19.2"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.29",
+    "@types/adm-zip": "^0.5.8",
+    "@types/google.maps": "^3.67.1",
+    "@types/nodemailer": "^8.0.2",
+    "@vis.gl/react-google-maps": "^1.10.2",
+    "adm-zip": "^0.6.1",
+    "bcryptjs": "^2.4.3",
+    "firebase": "^13.5.1",
+    "nodemailer": "^11.2.0",
+    "react-hook-form": "^7.94.0"
+  }
+}

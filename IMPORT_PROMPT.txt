@@ -1,0 +1,39 @@
+# Evercare Enterprise Hospital Management System (HMS) — Import Instructions
+
+Welcome to the imported Evercare HMS codebase! This repository contains a fully configured, production-ready enterprise hospital management system featuring 86 clinical, operational, financial, and administrative modules built with React, TypeScript, Express, and Prisma, standardized on Node.js + npm.
+
+## Quick Start Guide
+
+### 1. Install Dependencies
+Run a clean dependency installation across root, server, and client workspaces:
+```bash
+npm install
+```
+
+### 2. Configure Database Connection
+Set your `DATABASE_URL` in your environment or `.env` file (copy from `.env.example`):
+```bash
+cp .env.example .env
+```
+Update `DATABASE_URL` to point to your destination database (e.g., PostgreSQL or SQLite file).
+- Note: This portable package does not overwrite or seed the destination database automatically.
+
+### 3. Generate Prisma Client & Initialize Database Schema
+Generate the Prisma Client and push/sync your database schema:
+```bash
+npm run prisma:generate
+npm run prisma:migrate
+```
+
+### 4. Build & Run the Application
+Build the client and server assets, then start the development server:
+```bash
+npm run build
+npm run dev
+```
+- Backend API: `http://localhost:3000/api/health`
+- Frontend UI: `http://localhost:3000`
+
+### 5. Verify Modules & Features
+- Test hospital modules (Patients, Appointments, EMR, Pharmacy, Lab, Radiology, Billing, Wards, ICU, HR, Finance, Governance, Interop).
+- Verify Google Calendar, Google Drive Picker, Google Maps, and Firebase/Auth integrations.
