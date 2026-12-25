@@ -5,9 +5,11 @@ on:
     branches: [main, "fix/**"]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  actions: write
 
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
@@ -35,6 +37,32 @@ jobs:
         run: npm run lint
       - name: Build production bundles
         run: npm run build
+      - name: Commit synchronized lockfile
+        if: github.event_name == 'push'
+        id: lockfile
+        shell: bash
+        run: |
+          if ! git diff --quiet -- package-lock.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add package-lock.json
+            git commit -m "chore: synchronize npm lockfile"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+            echo "updated=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "updated=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Re-run verification for updated lockfile commit
+        if: steps.lockfile.outputs.updated == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: 'ci.yml',
+              ref: context.ref.replace('refs/heads/', ''),
+            });
       - name: Export synchronized lockfile
         uses: actions/upload-artifact@v4
         with:
