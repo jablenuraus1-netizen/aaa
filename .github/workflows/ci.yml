@@ -63,11 +63,11 @@ jobs:
         id: lockfile
         shell: bash
         run: |
-          if ! git diff --quiet -- package-lock.json; then
+          if ! git diff --quiet -- package-lock.json server/generated/prisma; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add package-lock.json
-            git commit -m "chore: synchronize npm lockfile"
+            git add package-lock.json server/generated/prisma
+            git commit -m "chore: update generated PostgreSQL Prisma client and lockfile"
             git push origin "HEAD:${GITHUB_REF_NAME}"
             echo "updated=true" >> "$GITHUB_OUTPUT"
           else
