@@ -18,8 +18,8 @@ Full-stack Hospital Management System built with React, TypeScript, Express, and
 3. Set `DATABASE_URL=file:./prisma/dev.db` for the bundled SQLite development setup. PostgreSQL is not the active Prisma provider in this branch.
 4. Install the workspace dependencies: `npm ci`.
 5. Generate the Prisma client and initialize the local database: `npx prisma generate --schema=prisma/schema.prisma` then `npm run prisma:setup`.
-6. Start the app: `npm run dev`.
-   - Backend API: `http://localhost:3000/api/health`
-   - Frontend: `http://localhost:5173`
+6. Start the bundled app: `npm run dev`, then open `http://localhost:3001`.
+   - Health check: `http://localhost:3001/api/health`
+   - For Vite hot reload, run `npm run dev:server` and `npm run dev:client` in separate terminals; open `http://localhost:5173`. The Vite proxy forwards API calls to port 3001.
 
 The seeded demo administrator uses `super_admin@hospital.com` / `Admin@123`. Change this password immediately and never use the demo credential in a real deployment. The application now rejects requests without a valid bearer token; there is no automatic administrator session.
