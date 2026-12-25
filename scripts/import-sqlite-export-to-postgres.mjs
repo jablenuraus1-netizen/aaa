@@ -245,7 +245,50 @@ async function main() {
             const type = tableTypes.get(column);
             if (!type) throw new Error(`Column not found in PostgreSQL schema: ${table}.${column}`);
             params.push(convertValue(rowValues[i], type, table, column));
-            let placeholder = `${params.length}`;
+            let placeholder = '
+            if (type === 'timestamp without time zone') placeholder += '::timestamp';
+            else if (type === 'timestamp with time zone') placeholder += '::timestamptz';
+            else if (type === 'boolean') placeholder += '::boolean';
+            tuple.push(placeholder);
+          }
+          placeholders.push(`(${tuple.join(', ')})`);
+        }
+        const quotedColumns = names.map((name) => `"${name}"`).join(', ');
+        await tx.$executeRawUnsafe(`INSERT INTO "${table}" (${quotedColumns}) VALUES ${placeholders.join(', ')}`, ...params);
+      }
+      console.log(`Imported ${table}: ${rows.length} rows`);
+    }
+
+    for (const update of deferredUpdates) {
+      await tx.$executeRawUnsafe(
+        `UPDATE "${update.table}" SET "${update.column}" = $1 WHERE "${update.pk}" = $2`,
+        update.value,
+        update.pkValue,
+      );
+    }
+
+    let total = 0;
+    for (const [table, expectedCount] of expected) {
+      const result = await tx.$queryRawUnsafe(`SELECT COUNT(*)::int AS count FROM "${table}"`);
+      const count = Number(result[0].count);
+      if (count !== expectedCount) throw new Error(`Post-import count mismatch for ${table}: expected ${expectedCount}, found ${count}`);
+      total += count;
+    }
+    if (total !== 2572) throw new Error(`Post-import total mismatch: expected 2,572, found ${total}`);
+  }, { maxWait: 10000, timeout: 120000 });
+
+  console.log(verifyOnly ? 'PostgreSQL data verification passed.' : 'PostgreSQL import completed: 120 tables, 2,572 records.');
+}
+
+main()
+  .catch((error) => {
+    console.error('[postgres-import] FAILED:', error instanceof Error ? error.message : error);
+    process.exitCode = 1;
+  })
+  .finally(async () => {
+    await prisma.$disconnect();
+  });
+ + params.length;
             if (type === 'timestamp without time zone') placeholder += '::timestamp';
             else if (type === 'timestamp with time zone') placeholder += '::timestamptz';
             else if (type === 'boolean') placeholder += '::boolean';
