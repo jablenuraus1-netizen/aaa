@@ -1,4 +1,5 @@
 import path from 'node:path';
+import dotenv from 'dotenv';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -6,6 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '../..');
 const schemaPath = path.join(rootDir, 'prisma', 'schema.prisma');
+dotenv.config({ path: path.join(rootDir, '.env') });
 
 if (!process.env.DATABASE_URL || !process.env.DIRECT_URL) {
   console.error('[setup-db] DATABASE_URL and DIRECT_URL must both point to PostgreSQL.');
