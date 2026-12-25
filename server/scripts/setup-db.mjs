@@ -1,68 +1,48 @@
-import fs from 'node:fs';
 import path from 'node:path';
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '../..');
 const schemaPath = path.join(rootDir, 'prisma', 'schema.prisma');
-const generatedIndexPath = path.join(rootDir, 'server', 'generated', 'prisma', 'index.js');
 
-const SEED_SCRIPTS = [
-  'seed.ts',
-  'seed-phase2.ts',
-  'seed-phase3.ts',
-  'seed-phase4.ts',
-  'seed-phase5.ts',
-  'seed-missing.ts',
-  'seed-doctor-fees.ts',
-  'seed-guardians.ts',
-  'seed-compliance.ts',
-  'seed-engagement.ts',
-  'seed-governance.ts',
-  'seed-interop.ts',
-  'seed-support-ops.ts',
-  'seed-system.ts',
-  'seed-tech-platform.ts',
-  'seed-demo-extra.ts',
-];
+if (!process.env.DATABASE_URL || !process.env.DIRECT_URL) {
+  console.error('[setup-db] DATABASE_URL and DIRECT_URL must both point to PostgreSQL.');
+  process.exit(1);
+}
+if (!/^postgres(?:ql)?:\/\//i.test(process.env.DATABASE_URL)) {
+  console.error('[setup-db] This branch requires PostgreSQL. SQLite URLs are not supported.');
+  process.exit(1);
+}
 
-const dbFilePath = path.join(rootDir, 'prisma', 'dev.db');
-const resolvedDbUrl = `file:${dbFilePath}`;
-const env = {
-  ...process.env,
-  DATABASE_URL: resolvedDbUrl,
-};
-
-if (!fs.existsSync(generatedIndexPath)) {
-  console.log('[setup-db] Generating Prisma Client into server/generated/prisma...');
-  execSync(`npx prisma generate --schema="${schemaPath}"`, {
+function run(args) {
+  execFileSync(process.execPath, [path.join(rootDir, 'node_modules', 'prisma', 'build', 'index.js'), ...args], {
     cwd: rootDir,
-    env,
+    env: process.env,
     stdio: 'inherit',
   });
 }
 
-const isFreshDb = !fs.existsSync(dbFilePath) || fs.statSync(dbFilePath).size < 4096;
-if (isFreshDb) {
-  fs.mkdirSync(path.dirname(dbFilePath), { recursive: true });
-  console.log(`[setup-db] Initializing SQLite database at ${dbFilePath}...`);
-  execSync(`npx prisma db push --schema="${schemaPath}" --skip-generate`, {
-    cwd: rootDir,
-    env,
-    stdio: 'inherit',
-  });
+console.log('[setup-db] Generating PostgreSQL Prisma Client...');
+run(['generate', '--schema', schemaPath]);
+console.log('[setup-db] Applying non-destructive Prisma schema changes...');
+run(['db', 'push', '--schema', schemaPath]);
 
-    for (const script of SEED_SCRIPTS) {
-      const scriptPath = path.join(rootDir, 'prisma', script);
-      if (fs.existsSync(scriptPath)) {
-        console.log(`[setup-db] Seeding ${script}...`);
-        execSync(`npx tsx "${scriptPath}"`, {
-          cwd: rootDir,
-          env,
-          stdio: 'inherit',
-        });
-      }
-    }
+if (process.env.SEED_DEMO_DATA === 'true') {
+  console.log('[setup-db] SEED_DEMO_DATA=true; running demo seed scripts...');
+  const seedScripts = [
+    'seed.ts', 'seed-phase2.ts', 'seed-phase3.ts', 'seed-phase4.ts',
+    'seed-phase5.ts', 'seed-missing.ts', 'seed-doctor-fees.ts',
+    'seed-guardians.ts', 'seed-compliance.ts', 'seed-engagement.ts',
+    'seed-governance.ts', 'seed-interop.ts', 'seed-support-ops.ts',
+    'seed-system.ts', 'seed-tech-platform.ts', 'seed-demo-extra.ts',
+  ];
+  for (const script of seedScripts) {
+    execFileSync(process.execPath, [path.join(rootDir, 'node_modules', 'tsx', 'dist', 'cli.mjs'), path.join(rootDir, 'prisma', script)], {
+      cwd: rootDir,
+      env: process.env,
+      stdio: 'inherit',
+    });
+  }
 }
